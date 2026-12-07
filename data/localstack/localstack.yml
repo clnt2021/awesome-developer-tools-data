@@ -1,0 +1,10 @@
+name: "LocalStack"
+description: "Emulates AWS cloud services locally for development and tests."
+source_url: "https://www.localstack.cloud/"
+category: "Local Development & Environments"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.localstack.cloud.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.localstack.cloud/>\n"
+updated_at: "2026-12-07 17:27"

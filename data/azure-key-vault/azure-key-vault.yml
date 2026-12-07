@@ -1,0 +1,10 @@
+name: "Azure Key Vault"
+description: "Managed service for storing secrets, keys and certificates on Azure."
+source_url: "https://azure.microsoft.com/products/key-vault"
+category: "Security & Secrets"
+tags:
+  - "paid"
+  - "secrets"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://azure.microsoft.com/products/key-vault>\n"
+updated_at: "2026-12-07 17:27"

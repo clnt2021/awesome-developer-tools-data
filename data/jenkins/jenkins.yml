@@ -1,0 +1,11 @@
+name: "Jenkins"
+description: "Extensible open-source automation server with a large plugin ecosystem."
+source_url: "https://www.jenkins.io/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ci-cd"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jenkins.io.ico"
+markdown: "## Details\n\n- Platforms: Linux, Windows, macOS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.jenkins.io/>\n- Repository: <https://github.com/jenkinsci/jenkins>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

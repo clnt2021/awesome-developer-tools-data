@@ -1,0 +1,11 @@
+name: "Drone"
+description: "Container-native CI platform configured with pipeline files in the repository."
+source_url: "https://www.drone.io/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "ci-cd"
+  - "containers"
+icon_url: "https://icons.duckduckgo.com/ip3/www.drone.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.drone.io/>\n- Repository: <https://github.com/harness/harness>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

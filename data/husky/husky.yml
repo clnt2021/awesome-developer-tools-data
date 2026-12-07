@@ -1,0 +1,9 @@
+name: "Husky"
+description: "Makes Git hooks easy to set up in JavaScript projects."
+source_url: "https://typicode.github.io/husky/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/typicode.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typicode.github.io/husky/>\n- Repository: <https://github.com/typicode/husky>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

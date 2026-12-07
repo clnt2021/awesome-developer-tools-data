@@ -1,0 +1,9 @@
+name: "Devbox"
+description: "Creates isolated development shells powered by Nix with a simple JSON file."
+source_url: "https://www.jetify.com/devbox"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetify.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.jetify.com/devbox>\n- Repository: <https://github.com/jetify-com/devbox>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

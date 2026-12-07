@@ -1,0 +1,9 @@
+name: "Espresso"
+description: "Android's official framework for writing reliable UI tests."
+source_url: "https://developer.android.com/training/testing/espresso"
+category: "Testing & QA"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.android.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developer.android.com/training/testing/espresso>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "SQLite"
+description: "Small embedded SQL database engine used in countless applications."
+source_url: "https://www.sqlite.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sqlite.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.sqlite.org/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Positron"
+description: "Posit's next-generation data science IDE built on the VS Code foundation."
+source_url: "https://positron.posit.co/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/positron.posit.co.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://positron.posit.co/>\n- Repository: <https://github.com/posit-dev/positron>\n"
+updated_at: "2026-12-07 17:27"

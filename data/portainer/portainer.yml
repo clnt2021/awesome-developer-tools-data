@@ -1,0 +1,11 @@
+name: "Portainer"
+description: "Management UI for Docker and Kubernetes environments."
+source_url: "https://www.portainer.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "containers"
+icon_url: "https://icons.duckduckgo.com/ip3/www.portainer.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.portainer.io/>\n- Repository: <https://github.com/portainer/portainer>\n\nLicense: Zlib.\n"
+updated_at: "2026-12-07 17:27"

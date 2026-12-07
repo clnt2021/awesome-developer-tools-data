@@ -1,0 +1,9 @@
+name: "Zipkin"
+description: "Distributed tracing system that helps troubleshoot latency problems."
+source_url: "https://zipkin.io/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/zipkin.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zipkin.io/>\n- Repository: <https://github.com/openzipkin/zipkin>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

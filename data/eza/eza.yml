@@ -1,0 +1,9 @@
+name: "eza"
+description: "Modern replacement for ls with colors, icons and Git status."
+source_url: "https://eza.rocks/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/eza.rocks.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://eza.rocks/>\n- Repository: <https://github.com/eza-community/eza>\n\nLicense: EUPL-1.2.\n"
+updated_at: "2026-12-07 17:27"

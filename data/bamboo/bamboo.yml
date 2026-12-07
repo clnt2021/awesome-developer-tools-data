@@ -1,0 +1,10 @@
+name: "Bamboo"
+description: "Atlassian's CI server that integrates with Jira and Bitbucket."
+source_url: "https://www.atlassian.com/software/bamboo"
+category: "CI/CD & Build"
+tags:
+  - "paid"
+  - "ci-cd"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Platforms: Linux, Windows\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/bamboo>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Visual Studio"
+description: "Microsoft's full IDE for .NET, C++ and other languages, with a free Community edition and paid Professional and Enterprise tiers."
+source_url: "https://visualstudio.microsoft.com/"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/visualstudio.microsoft.com.ico"
+markdown: "## Details\n\n- Platforms: Windows, macOS\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://visualstudio.microsoft.com/>\n"
+updated_at: "2026-12-07 17:27"

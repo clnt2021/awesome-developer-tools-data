@@ -1,0 +1,9 @@
+name: "rclone"
+description: "Command-line program for syncing files to and from cloud storage."
+source_url: "https://rclone.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/rclone.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rclone.org/>\n- Repository: <https://github.com/rclone/rclone>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

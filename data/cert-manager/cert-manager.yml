@@ -1,0 +1,10 @@
+name: "cert-manager"
+description: "Automates certificate management inside Kubernetes."
+source_url: "https://cert-manager.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/cert-manager.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cert-manager.io/>\n- Repository: <https://github.com/cert-manager/cert-manager>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

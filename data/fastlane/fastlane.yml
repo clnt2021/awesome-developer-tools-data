@@ -1,0 +1,10 @@
+name: "Fastlane"
+description: "Automates building, signing and releasing iOS and Android apps."
+source_url: "https://fastlane.tools/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/fastlane.tools.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fastlane.tools/>\n- Repository: <https://github.com/fastlane/fastlane>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

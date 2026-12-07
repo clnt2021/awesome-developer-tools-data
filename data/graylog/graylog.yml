@@ -1,0 +1,11 @@
+name: "Graylog"
+description: "Log management platform with an open core and enterprise add-ons."
+source_url: "https://graylog.org/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/graylog.org.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://graylog.org/>\n- Repository: <https://github.com/Graylog2/graylog2-server>\n"
+updated_at: "2026-12-07 17:27"

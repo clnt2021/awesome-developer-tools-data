@@ -1,0 +1,9 @@
+name: "Alertmanager"
+description: "Handles alerts from Prometheus and routes them to receivers."
+source_url: "https://prometheus.io/docs/alerting/latest/alertmanager/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/prometheus.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://prometheus.io/docs/alerting/latest/alertmanager/>\n- Repository: <https://github.com/prometheus/alertmanager>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

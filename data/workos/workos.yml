@@ -1,0 +1,10 @@
+name: "WorkOS"
+description: "APIs for enterprise features like SSO and directory sync."
+source_url: "https://workos.com/"
+category: "Security & Secrets"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/workos.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://workos.com/>\n"
+updated_at: "2026-12-07 17:27"

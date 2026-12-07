@@ -1,0 +1,10 @@
+name: "Argo Workflows"
+description: "Container-native workflow engine for orchestrating jobs on Kubernetes."
+source_url: "https://argoproj.github.io/workflows/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/argoproj.github.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://argoproj.github.io/workflows/>\n- Repository: <https://github.com/argoproj/argo-workflows>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

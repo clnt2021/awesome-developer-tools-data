@@ -1,0 +1,10 @@
+name: "RapidAPI for Mac"
+description: "Native Mac API client formerly known as Paw."
+source_url: "https://paw.cloud/"
+category: "API Development & Testing"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/paw.cloud.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://paw.cloud/>\n"
+updated_at: "2026-12-07 17:27"

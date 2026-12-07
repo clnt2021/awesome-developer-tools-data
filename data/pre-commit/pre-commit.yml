@@ -1,0 +1,9 @@
+name: "pre-commit"
+description: "Framework for managing multi-language Git pre-commit hooks."
+source_url: "https://pre-commit.com/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pre-commit.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pre-commit.com/>\n- Repository: <https://github.com/pre-commit/pre-commit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

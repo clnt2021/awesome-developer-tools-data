@@ -1,0 +1,10 @@
+name: "Locust"
+description: "Load testing tool where user behavior is defined in Python code."
+source_url: "https://locust.io/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/locust.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://locust.io/>\n- Repository: <https://github.com/locustio/locust>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

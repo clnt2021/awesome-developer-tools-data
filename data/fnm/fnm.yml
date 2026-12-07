@@ -1,0 +1,9 @@
+name: "fnm"
+description: "Fast Node.js version manager written in Rust."
+source_url: "https://github.com/Schniz/fnm"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/Schniz/fnm>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

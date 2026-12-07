@@ -1,0 +1,12 @@
+name: "Scalar"
+description: "Open-source API reference and client generated from OpenAPI documents."
+source_url: "https://scalar.com/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "openapi"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/scalar.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://scalar.com/>\n- Repository: <https://github.com/scalar/scalar>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

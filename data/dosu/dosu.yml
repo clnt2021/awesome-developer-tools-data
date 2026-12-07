@@ -1,0 +1,12 @@
+name: "Dosu"
+description: "Platform that spots where coding agents get stuck, writes runbooks for them and makes changes so they can work with less supervision."
+source_url: "https://dosu.dev/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/dosu.dev.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://dosu.dev/>\n"
+updated_at: "2026-12-07 17:27"

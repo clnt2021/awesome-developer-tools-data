@@ -1,0 +1,10 @@
+name: "Volta"
+description: "JavaScript toolchain manager that pins tool versions per project."
+source_url: "https://volta.sh/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/volta.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://volta.sh/>\n- Repository: <https://github.com/volta-cli/volta>\n"
+updated_at: "2026-12-07 17:27"

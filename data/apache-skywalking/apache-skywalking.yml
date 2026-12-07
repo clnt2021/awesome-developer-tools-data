@@ -1,0 +1,9 @@
+name: "Apache SkyWalking"
+description: "Application performance monitoring system designed for microservices and cloud native setups."
+source_url: "https://skywalking.apache.org/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/skywalking.apache.org.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://skywalking.apache.org/>\n- Repository: <https://github.com/apache/skywalking>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

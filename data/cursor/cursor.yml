@@ -1,0 +1,11 @@
+name: "Cursor"
+description: "AI-first code editor derived from VS Code with chat, inline edits and an agent mode."
+source_url: "https://cursor.com/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cursor.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cursor.com/>\n"
+updated_at: "2026-12-07 17:27"

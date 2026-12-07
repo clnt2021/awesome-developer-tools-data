@@ -1,0 +1,10 @@
+name: "Swimm"
+description: "Service for modernizing legacy systems: the team builds what is needed on top of the existing system and hands over a foundation that coding agents can keep working with."
+source_url: "https://swimm.io/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/swimm.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://swimm.io/>\n"
+updated_at: "2026-12-07 17:27"

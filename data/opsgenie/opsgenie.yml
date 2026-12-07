@@ -1,0 +1,10 @@
+name: "Opsgenie"
+description: "Atlassian alerting and on-call scheduling product. Its site now points users to migrate to Jira Service Management, which takes over these functions."
+source_url: "https://www.atlassian.com/software/opsgenie"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/opsgenie>\n"
+updated_at: "2026-12-07 17:27"

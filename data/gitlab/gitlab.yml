@@ -1,0 +1,11 @@
+name: "GitLab"
+description: "DevOps platform with Git hosting, CI/CD and issue tracking, with a self-managed edition."
+source_url: "https://about.gitlab.com/"
+category: "Version Control & Code Review"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/about.gitlab.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://about.gitlab.com/>\n- Repository: <https://gitlab.com/gitlab-org/gitlab>\n"
+updated_at: "2026-12-07 17:27"

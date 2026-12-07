@@ -1,0 +1,10 @@
+name: "SonarQube"
+description: "Code quality and security analysis server with a free community edition."
+source_url: "https://www.sonarsource.com/products/sonarqube/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sonarsource.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.sonarsource.com/products/sonarqube/>\n- Repository: <https://github.com/SonarSource/sonarqube>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

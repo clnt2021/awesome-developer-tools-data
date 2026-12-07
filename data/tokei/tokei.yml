@@ -1,0 +1,9 @@
+name: "tokei"
+description: "Counts lines of code by language quickly."
+source_url: "https://github.com/XAMPPRocky/tokei"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/XAMPPRocky/tokei>\n"
+updated_at: "2026-12-07 17:27"

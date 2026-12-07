@@ -1,0 +1,9 @@
+name: "Backstage"
+description: "Open-source framework for building developer portals, started at Spotify."
+source_url: "https://backstage.io/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/backstage.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://backstage.io/>\n- Repository: <https://github.com/backstage/backstage>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Fluent Bit"
+description: "Lightweight log processor and forwarder from the Fluentd family."
+source_url: "https://fluentbit.io/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/fluentbit.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fluentbit.io/>\n- Repository: <https://github.com/fluent/fluent-bit>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

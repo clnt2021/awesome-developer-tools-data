@@ -1,0 +1,11 @@
+name: "gRPCurl"
+description: "Command-line tool like curl for talking to gRPC servers."
+source_url: "https://github.com/fullstorydev/grpcurl"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/fullstorydev/grpcurl>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

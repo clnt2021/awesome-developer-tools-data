@@ -1,0 +1,10 @@
+name: "Blacksmith"
+description: "Faster GitHub Actions runners offered as a drop-in replacement."
+source_url: "https://www.blacksmith.sh/"
+category: "CI/CD & Build"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.blacksmith.sh.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.blacksmith.sh/>\n"
+updated_at: "2026-12-07 17:27"

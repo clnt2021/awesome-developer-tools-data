@@ -1,0 +1,9 @@
+name: "MkDocs"
+description: "Static site generator for project documentation written in Markdown."
+source_url: "https://www.mkdocs.org/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mkdocs.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mkdocs.org/>\n- Repository: <https://github.com/mkdocs/mkdocs>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 17:27"

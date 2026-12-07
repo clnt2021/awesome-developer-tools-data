@@ -1,0 +1,9 @@
+name: "Nix"
+description: "Package manager and build system for reproducible environments and builds."
+source_url: "https://nixos.org/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nixos.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nixos.org/>\n- Repository: <https://github.com/NixOS/nix>\n\nLicense: LGPL-2.1.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "VitePress"
+description: "Vite-powered static site generator for documentation."
+source_url: "https://vitepress.dev/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/vitepress.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vitepress.dev/>\n- Repository: <https://github.com/vuejs/vitepress>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

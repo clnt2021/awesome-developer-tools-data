@@ -1,0 +1,9 @@
+name: "Directus"
+description: "Open-source data platform that wraps any SQL database with an API and admin app."
+source_url: "https://directus.com/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/directus.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://directus.com/>\n- Repository: <https://github.com/directus/directus>\n"
+updated_at: "2026-12-07 17:27"

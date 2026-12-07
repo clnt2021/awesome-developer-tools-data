@@ -1,0 +1,9 @@
+name: "OSV-Scanner"
+description: "Google tool that finds known vulnerabilities in dependencies using the OSV database."
+source_url: "https://google.github.io/osv-scanner/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/google.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://google.github.io/osv-scanner/>\n- Repository: <https://github.com/google/osv-scanner>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

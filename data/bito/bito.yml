@@ -1,0 +1,11 @@
+name: "Bito"
+description: "Developer tool whose Governor component reads your code and routes each coding-agent request to a suitable model, aiming to lower agent costs. Works with Claude Code, Cursor and Codex."
+source_url: "https://bito.ai/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/bito.ai.ico"
+markdown: "## Details\n\n- Platforms: Web, macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bito.ai/>\n"
+updated_at: "2026-12-07 17:27"

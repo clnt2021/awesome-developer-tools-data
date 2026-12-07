@@ -1,0 +1,12 @@
+name: "IntelliJ IDEA"
+description: "JetBrains IDE for Java and Kotlin with code intelligence, built-in tools and support for running AI agents inside the editor."
+source_url: "https://www.jetbrains.com/idea/"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "java"
+  - "jetbrains"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jetbrains.com/idea/>\n- Repository: <https://github.com/JetBrains/intellij-community>\n"
+updated_at: "2026-12-07 17:27"

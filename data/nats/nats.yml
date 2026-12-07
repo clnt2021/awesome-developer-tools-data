@@ -1,0 +1,9 @@
+name: "NATS"
+description: "Lightweight messaging system for cloud native apps."
+source_url: "https://nats.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nats.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nats.io/>\n- Repository: <https://github.com/nats-io/nats-server>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

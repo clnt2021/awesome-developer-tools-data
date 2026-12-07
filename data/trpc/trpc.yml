@@ -1,0 +1,11 @@
+name: "tRPC"
+description: "Lets TypeScript teams build end-to-end typesafe APIs without a schema or code generation."
+source_url: "https://trpc.io/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/trpc.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://trpc.io/>\n- Repository: <https://github.com/trpc/trpc>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

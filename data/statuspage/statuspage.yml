@@ -1,0 +1,10 @@
+name: "Statuspage"
+description: "Hosted status page product from Atlassian for communicating incidents."
+source_url: "https://www.atlassian.com/software/statuspage"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/statuspage>\n"
+updated_at: "2026-12-07 17:27"

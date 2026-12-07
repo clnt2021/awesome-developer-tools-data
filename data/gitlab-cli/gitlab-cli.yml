@@ -1,0 +1,10 @@
+name: "GitLab CLI"
+description: "Official command-line tool for GitLab."
+source_url: "https://gitlab.com/gitlab-org/cli"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/gitlab.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gitlab.com/gitlab-org/cli>\n"
+updated_at: "2026-12-07 17:27"

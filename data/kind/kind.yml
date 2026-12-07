@@ -1,0 +1,10 @@
+name: "kind"
+description: "Runs local Kubernetes clusters using Docker containers as nodes."
+source_url: "https://kind.sigs.k8s.io/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/kind.sigs.k8s.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kind.sigs.k8s.io/>\n- Repository: <https://github.com/kubernetes-sigs/kind>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "incident.io"
+description: "Incident management that runs response from Slack and Teams."
+source_url: "https://incident.io/"
+category: "Observability & Debugging"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/incident.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://incident.io/>\n"
+updated_at: "2026-12-07 17:27"

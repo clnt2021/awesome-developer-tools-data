@@ -1,0 +1,9 @@
+name: "direnv"
+description: "Loads and unloads environment variables when you enter a directory."
+source_url: "https://direnv.net/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/direnv.net.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://direnv.net/>\n- Repository: <https://github.com/direnv/direnv>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

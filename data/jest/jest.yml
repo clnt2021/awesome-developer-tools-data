@@ -1,0 +1,10 @@
+name: "Jest"
+description: "JavaScript test runner with snapshot testing and mocking built in."
+source_url: "https://jestjs.io/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/jestjs.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jestjs.io/>\n- Repository: <https://github.com/jestjs/jest>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

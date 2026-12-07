@@ -1,0 +1,10 @@
+name: "Velero"
+description: "Backs up and restores Kubernetes cluster resources and volumes."
+source_url: "https://velero.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/velero.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://velero.io/>\n- Repository: <https://github.com/velero-io/velero>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "tldr pages"
+description: "Community-written simplified man pages with practical examples."
+source_url: "https://tldr.sh/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/tldr.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tldr.sh/>\n- Repository: <https://github.com/tldr-pages/tldr>\n"
+updated_at: "2026-12-07 17:27"

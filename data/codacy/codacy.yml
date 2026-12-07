@@ -1,0 +1,10 @@
+name: "Codacy"
+description: "Automated code quality and security review platform for pull requests."
+source_url: "https://www.codacy.com/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.codacy.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.codacy.com/>\n"
+updated_at: "2026-12-07 17:27"

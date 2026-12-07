@@ -1,0 +1,9 @@
+name: "Fork"
+description: "Graphical Git client for macOS and Windows, offered with a free evaluation period before a license is needed."
+source_url: "https://git-fork.com/"
+category: "Version Control & Code Review"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/git-fork.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://git-fork.com/>\n"
+updated_at: "2026-12-07 17:27"

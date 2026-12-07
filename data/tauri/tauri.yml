@@ -1,0 +1,9 @@
+name: "Tauri"
+description: "Framework for building small desktop and mobile apps with a web frontend."
+source_url: "https://tauri.app/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tauri.app.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tauri.app/>\n- Repository: <https://github.com/tauri-apps/tauri>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

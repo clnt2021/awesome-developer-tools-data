@@ -1,0 +1,11 @@
+name: "Expo"
+description: "Framework and services for building React Native apps."
+source_url: "https://expo.dev/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/expo.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://expo.dev/>\n- Repository: <https://github.com/expo/expo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

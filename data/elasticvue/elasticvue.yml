@@ -1,0 +1,9 @@
+name: "Elasticvue"
+description: "GUI for Elasticsearch and OpenSearch clusters in browser and desktop."
+source_url: "https://elasticvue.com/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/elasticvue.com.ico"
+markdown: "## Details\n\n- Platforms: Web, macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://elasticvue.com/>\n- Repository: <https://github.com/cars10/elasticvue>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

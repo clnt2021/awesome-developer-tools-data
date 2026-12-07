@@ -1,0 +1,12 @@
+name: "Swagger UI"
+description: "Renders interactive documentation from an OpenAPI definition in the browser."
+source_url: "https://swagger.io/tools/swagger-ui/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "openapi"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/swagger.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://swagger.io/tools/swagger-ui/>\n- Repository: <https://github.com/swagger-api/swagger-ui>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

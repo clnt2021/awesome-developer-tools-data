@@ -1,0 +1,11 @@
+name: "Hasura"
+description: "Data access platform behind a GraphQL engine that exposes databases as APIs, and PromptQL for connecting AI to data."
+source_url: "https://hasura.io/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/hasura.io.ico"
+markdown: "## Details\n\n- Platforms: Web, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hasura.io/>\n- Repository: <https://github.com/hasura/graphql-engine>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

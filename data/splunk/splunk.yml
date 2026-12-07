@@ -1,0 +1,10 @@
+name: "Splunk"
+description: "Platform for searching, monitoring and analyzing machine-generated data."
+source_url: "https://www.splunk.com/"
+category: "Observability & Debugging"
+tags:
+  - "paid"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/www.splunk.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.splunk.com/>\n"
+updated_at: "2026-12-07 17:27"

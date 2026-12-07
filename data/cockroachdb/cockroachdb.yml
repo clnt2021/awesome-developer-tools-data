@@ -1,0 +1,10 @@
+name: "CockroachDB"
+description: "Distributed SQL database with Postgres compatibility."
+source_url: "https://www.cockroachlabs.com/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cockroachlabs.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.cockroachlabs.com/>\n- Repository: <https://github.com/cockroachdb/cockroach>\n"
+updated_at: "2026-12-07 17:27"

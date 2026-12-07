@@ -1,0 +1,9 @@
+name: "Renovate"
+description: "Automated dependency update bot for many package managers and Git hosts."
+source_url: "https://www.mend.io/renovate/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mend.io.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mend.io/renovate/>\n- Repository: <https://github.com/renovatebot/renovate>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Lando"
+description: "Configurable local development environments built on Docker."
+source_url: "https://lando.dev/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/lando.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lando.dev/>\n- Repository: <https://github.com/lando/core>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

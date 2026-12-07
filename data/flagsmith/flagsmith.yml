@@ -1,0 +1,9 @@
+name: "Flagsmith"
+description: "Open-source feature flag and remote config service."
+source_url: "https://www.flagsmith.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.flagsmith.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.flagsmith.com/>\n- Repository: <https://github.com/Flagsmith/flagsmith>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

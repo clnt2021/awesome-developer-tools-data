@@ -1,0 +1,9 @@
+name: "Allure Report"
+description: "Test reporting tool that turns results into readable interactive reports."
+source_url: "https://allurereport.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/allurereport.org.ico"
+markdown: "## Details\n\n- Platforms: CLI, Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://allurereport.org/>\n- Repository: <https://github.com/allure-framework/allure2>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

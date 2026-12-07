@@ -1,0 +1,11 @@
+name: "Chocolatey"
+description: "Package manager for Windows with community and paid editions."
+source_url: "https://chocolatey.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "package-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/chocolatey.org.ico"
+markdown: "## Details\n\n- Platforms: Windows\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://chocolatey.org/>\n- Repository: <https://github.com/chocolatey/choco>\n"
+updated_at: "2026-12-07 17:27"

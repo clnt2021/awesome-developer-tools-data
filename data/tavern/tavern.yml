@@ -1,0 +1,9 @@
+name: "Tavern"
+description: "Pytest plugin for testing REST and MQTT APIs with YAML test files."
+source_url: "https://tavern.readthedocs.io/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tavern.readthedocs.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tavern.readthedocs.io/>\n- Repository: <https://github.com/taverntesting/tavern>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

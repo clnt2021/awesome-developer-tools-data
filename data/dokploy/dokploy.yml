@@ -1,0 +1,10 @@
+name: "Dokploy"
+description: "Self-hostable deployment platform for apps and databases."
+source_url: "https://dokploy.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dokploy.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://dokploy.com/>\n- Repository: <https://github.com/Dokploy/dokploy>\n"
+updated_at: "2026-12-07 17:27"

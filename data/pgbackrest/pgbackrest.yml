@@ -1,0 +1,9 @@
+name: "pgBackRest"
+description: "Reliable backup and restore tool for PostgreSQL."
+source_url: "https://pgbackrest.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pgbackrest.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pgbackrest.org/>\n- Repository: <https://github.com/pgbackrest/pgbackrest>\n"
+updated_at: "2026-12-07 17:27"

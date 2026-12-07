@@ -1,0 +1,11 @@
+name: "OrbStack"
+description: "Fast Docker and Linux machine runner for macOS."
+source_url: "https://orbstack.dev/"
+category: "Local Development & Environments"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "containers"
+icon_url: "https://icons.duckduckgo.com/ip3/orbstack.dev.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://orbstack.dev/>\n"
+updated_at: "2026-12-07 17:27"

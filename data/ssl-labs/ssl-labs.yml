@@ -1,0 +1,9 @@
+name: "SSL Labs"
+description: "Online test of a server's TLS configuration."
+source_url: "https://www.ssllabs.com/ssltest/"
+category: "Security & Secrets"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ssllabs.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.ssllabs.com/ssltest/>\n"
+updated_at: "2026-12-07 17:27"

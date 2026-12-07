@@ -1,0 +1,9 @@
+name: "Commitlint"
+description: "Checks that commit messages follow a convention."
+source_url: "https://commitlint.js.org/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/commitlint.js.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://commitlint.js.org/>\n- Repository: <https://github.com/conventional-changelog/commitlint>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

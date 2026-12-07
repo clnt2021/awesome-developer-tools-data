@@ -1,0 +1,11 @@
+name: "Builder.io"
+description: "Platform where engineers, designers and product teams work together on one codebase, with AI agents assisting. Evolved from a visual development and headless CMS tool."
+source_url: "https://www.builder.io/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.builder.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.builder.io/>\n- Repository: <https://github.com/BuilderIO/builder>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Weaviate"
+description: "Open-source vector database with hybrid search."
+source_url: "https://weaviate.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/weaviate.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://weaviate.io/>\n- Repository: <https://github.com/weaviate/weaviate>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Yazi"
+description: "Rust-based file manager for the terminal that uses asynchronous I/O."
+source_url: "https://yazi-rs.github.io/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/yazi-rs.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yazi-rs.github.io/>\n- Repository: <https://github.com/sxyazi/yazi>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

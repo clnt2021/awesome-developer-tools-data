@@ -1,0 +1,10 @@
+name: "Devin"
+description: "Autonomous software engineering agent from Cognition that works from tickets and prompts."
+source_url: "https://devin.ai/"
+category: "AI Coding Assistants"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/devin.ai.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://devin.ai/>\n"
+updated_at: "2026-12-07 17:27"

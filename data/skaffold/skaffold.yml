@@ -1,0 +1,10 @@
+name: "Skaffold"
+description: "Command-line tool that automates build and deploy loops for Kubernetes apps."
+source_url: "https://skaffold.dev/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/skaffold.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://skaffold.dev/>\n- Repository: <https://github.com/GoogleContainerTools/skaffold>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

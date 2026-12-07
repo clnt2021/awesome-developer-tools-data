@@ -1,0 +1,11 @@
+name: "Spacelift"
+description: "Infrastructure orchestration platform for Terraform, OpenTofu and Ansible."
+source_url: "https://spacelift.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "paid"
+  - "iac"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/spacelift.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://spacelift.io/>\n"
+updated_at: "2026-12-07 17:27"

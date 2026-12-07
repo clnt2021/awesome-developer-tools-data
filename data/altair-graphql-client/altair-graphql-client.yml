@@ -1,0 +1,10 @@
+name: "Altair GraphQL Client"
+description: "Feature-rich GraphQL client available as desktop app and browser extension."
+source_url: "https://altairgraphql.dev/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/altairgraphql.dev.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux, Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://altairgraphql.dev/>\n- Repository: <https://github.com/altair-graphql/altair>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

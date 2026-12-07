@@ -1,0 +1,10 @@
+name: "Kibana"
+description: "Visualization and management UI for Elasticsearch."
+source_url: "https://www.elastic.co/kibana"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.elastic.co.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.elastic.co/kibana>\n- Repository: <https://github.com/elastic/kibana>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "TeamCity"
+description: "JetBrains CI server with build chains, Kotlin DSL configuration and cloud or on-prem hosting."
+source_url: "https://www.jetbrains.com/teamcity/"
+category: "CI/CD & Build"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ci-cd"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jetbrains.com/teamcity/>\n"
+updated_at: "2026-12-07 17:27"

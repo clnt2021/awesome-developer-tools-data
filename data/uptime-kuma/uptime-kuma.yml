@@ -1,0 +1,10 @@
+name: "Uptime Kuma"
+description: "Self-hosted monitoring tool for tracking uptime of HTTP, TCP and other services."
+source_url: "https://uptime.kuma.pet/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/uptime.kuma.pet.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://uptime.kuma.pet/>\n- Repository: <https://github.com/louislam/uptime-kuma>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

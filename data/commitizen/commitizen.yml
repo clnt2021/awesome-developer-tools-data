@@ -1,0 +1,9 @@
+name: "Commitizen"
+description: "Command-line helper for writing standardized commit messages and bumping versions."
+source_url: "https://commitizen-tools.github.io/commitizen/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/commitizen-tools.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://commitizen-tools.github.io/commitizen/>\n- Repository: <https://github.com/commitizen-tools/commitizen>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

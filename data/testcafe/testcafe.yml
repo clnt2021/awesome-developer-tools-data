@@ -1,0 +1,10 @@
+name: "TestCafe"
+description: "Node.js tool for end-to-end web testing that needs no WebDriver."
+source_url: "https://testcafe.io/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "browser"
+icon_url: "https://icons.duckduckgo.com/ip3/testcafe.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://testcafe.io/>\n- Repository: <https://github.com/DevExpress/testcafe>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

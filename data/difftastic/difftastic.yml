@@ -1,0 +1,9 @@
+name: "difftastic"
+description: "Structural diff tool that understands syntax of many languages."
+source_url: "https://difftastic.wilfred.me.uk/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/difftastic.wilfred.me.uk.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://difftastic.wilfred.me.uk/>\n- Repository: <https://github.com/Wilfred/difftastic>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

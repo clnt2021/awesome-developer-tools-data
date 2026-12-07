@@ -1,0 +1,9 @@
+name: "PM2"
+description: "Production process manager for Node.js applications."
+source_url: "https://pm2.keymetrics.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pm2.keymetrics.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pm2.keymetrics.io/>\n- Repository: <https://github.com/Unitech/pm2>\n"
+updated_at: "2026-12-07 17:27"

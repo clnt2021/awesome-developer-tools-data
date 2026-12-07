@@ -1,0 +1,9 @@
+name: "Nuxt"
+description: "Vue framework for full-stack web applications."
+source_url: "https://nuxt.com/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxt.com/>\n- Repository: <https://github.com/nuxt/nuxt>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

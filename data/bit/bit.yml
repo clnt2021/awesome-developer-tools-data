@@ -1,0 +1,10 @@
+name: "Bit"
+description: "Platform for building and sharing composable components."
+source_url: "https://bit.dev/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/bit.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bit.dev/>\n- Repository: <https://github.com/teambit/bit>\n"
+updated_at: "2026-12-07 17:27"

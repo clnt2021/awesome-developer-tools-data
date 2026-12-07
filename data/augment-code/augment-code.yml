@@ -1,0 +1,10 @@
+name: "Augment Code"
+description: "AI coding assistant that indexes large codebases to answer questions and make changes."
+source_url: "https://www.augmentcode.com/"
+category: "AI Coding Assistants"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.augmentcode.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.augmentcode.com/>\n"
+updated_at: "2026-12-07 17:27"

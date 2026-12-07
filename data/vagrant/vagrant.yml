@@ -1,0 +1,10 @@
+name: "Vagrant"
+description: "Tool for building and managing portable virtual machine environments."
+source_url: "https://developer.hashicorp.com/vagrant"
+category: "Local Development & Environments"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.hashicorp.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://developer.hashicorp.com/vagrant>\n- Repository: <https://github.com/hashicorp/vagrant>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

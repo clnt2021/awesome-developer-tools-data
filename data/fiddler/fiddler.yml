@@ -1,0 +1,11 @@
+name: "Fiddler"
+description: "Web debugging proxy family from Progress Telerik with Everywhere and Classic editions."
+source_url: "https://www.telerik.com/fiddler"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.telerik.com.ico"
+markdown: "## Details\n\n- Platforms: Windows, macOS, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.telerik.com/fiddler>\n"
+updated_at: "2026-12-07 17:27"

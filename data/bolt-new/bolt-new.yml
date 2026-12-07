@@ -1,0 +1,11 @@
+name: "Bolt.new"
+description: "Browser tool from StackBlitz that generates and runs full-stack apps from prompts."
+source_url: "https://bolt.new/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/bolt.new.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bolt.new/>\n"
+updated_at: "2026-12-07 17:27"

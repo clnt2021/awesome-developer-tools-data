@@ -1,0 +1,10 @@
+name: "SourceHut"
+description: "Minimalist hosting platform for open-source projects with mailing-list workflows."
+source_url: "https://sourcehut.org/"
+category: "Version Control & Code Review"
+tags:
+  - "paid"
+  - "hosting"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcehut.org.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://sourcehut.org/>\n- Repository: <https://git.sr.ht/~sircmpwn/sourcehut>\n"
+updated_at: "2026-12-07 17:27"

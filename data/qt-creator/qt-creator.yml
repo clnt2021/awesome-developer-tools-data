@@ -1,0 +1,10 @@
+name: "Qt Creator"
+description: "Cross-platform IDE for Qt application development in C++ and QML."
+source_url: "https://www.qt.io/product/development-tools"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qt.io.ico"
+markdown: "## Details\n\n- Platforms: Windows, macOS, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.qt.io/product/development-tools>\n"
+updated_at: "2026-12-07 17:27"

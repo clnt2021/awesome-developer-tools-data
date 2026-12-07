@@ -1,0 +1,9 @@
+name: "PgBouncer"
+description: "Lightweight connection pooler for PostgreSQL."
+source_url: "https://www.pgbouncer.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pgbouncer.org.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.pgbouncer.org/>\n- Repository: <https://github.com/pgbouncer/pgbouncer>\n"
+updated_at: "2026-12-07 17:27"

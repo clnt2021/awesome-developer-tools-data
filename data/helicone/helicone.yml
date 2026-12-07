@@ -1,0 +1,9 @@
+name: "Helicone"
+description: "AI gateway and LLM observability platform for routing requests to model providers and monitoring usage, latency and cost."
+source_url: "https://www.helicone.ai/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.helicone.ai.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.helicone.ai/>\n- Repository: <https://github.com/Helicone/helicone>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

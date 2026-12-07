@@ -1,0 +1,9 @@
+name: "Electron"
+description: "Framework for cross-platform desktop apps with web technologies."
+source_url: "https://www.electronjs.org/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.electronjs.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.electronjs.org/>\n- Repository: <https://github.com/electron/electron>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

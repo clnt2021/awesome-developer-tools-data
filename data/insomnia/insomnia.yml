@@ -1,0 +1,11 @@
+name: "Insomnia"
+description: "API client by Kong that handles REST, GraphQL and gRPC with local and cloud storage."
+source_url: "https://insomnia.rest/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/insomnia.rest.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://insomnia.rest/>\n- Repository: <https://github.com/Kong/insomnia>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

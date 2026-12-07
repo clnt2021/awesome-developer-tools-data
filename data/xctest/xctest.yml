@@ -1,0 +1,9 @@
+name: "XCTest"
+description: "Apple's test framework integrated into Xcode for unit and UI tests."
+source_url: "https://developer.apple.com/documentation/xctest"
+category: "Testing & QA"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.apple.com.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developer.apple.com/documentation/xctest>\n"
+updated_at: "2026-12-07 17:27"

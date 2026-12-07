@@ -1,0 +1,9 @@
+name: "Eclipse Theia"
+description: "Framework for building desktop and cloud IDEs using web technologies."
+source_url: "https://theia-ide.org/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/theia-ide.org.ico"
+markdown: "## Details\n\n- Platforms: Web, Linux, macOS, Windows\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://theia-ide.org/>\n- Repository: <https://github.com/eclipse-theia/theia>\n\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

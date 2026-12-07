@@ -1,0 +1,9 @@
+name: "Authentik"
+description: "Open-source identity provider with flexible flows and SSO."
+source_url: "https://goauthentik.io/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/goauthentik.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://goauthentik.io/>\n- Repository: <https://github.com/goauthentik/authentik>\n"
+updated_at: "2026-12-07 17:27"

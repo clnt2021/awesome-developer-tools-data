@@ -1,0 +1,9 @@
+name: "DbGate"
+description: "Cross-platform database manager for SQL and NoSQL, available as desktop or web app."
+source_url: "https://www.dbgate.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dbgate.io.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux, Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.dbgate.io/>\n- Repository: <https://github.com/dbgate/dbgate>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

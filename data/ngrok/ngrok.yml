@@ -1,0 +1,10 @@
+name: "ngrok"
+description: "Exposes local services to the internet through secure tunnels with an API gateway layer."
+source_url: "https://ngrok.com/"
+category: "Local Development & Environments"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ngrok.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ngrok.com/>\n"
+updated_at: "2026-12-07 17:27"

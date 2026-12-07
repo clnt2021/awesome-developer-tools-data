@@ -1,0 +1,10 @@
+name: "GitKraken"
+description: "Cross-platform Git client with a visual commit graph and merge tools."
+source_url: "https://www.gitkraken.com/"
+category: "Version Control & Code Review"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gitkraken.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.gitkraken.com/>\n"
+updated_at: "2026-12-07 17:27"

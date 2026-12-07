@@ -1,0 +1,9 @@
+name: "Doxygen"
+description: "Generates documentation from annotated C++ and other source code."
+source_url: "https://www.doxygen.nl/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.doxygen.nl.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.doxygen.nl/>\n- Repository: <https://github.com/doxygen/doxygen>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

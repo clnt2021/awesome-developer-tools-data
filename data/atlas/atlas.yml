@@ -1,0 +1,10 @@
+name: "Atlas"
+description: "Schema-as-code tool for managing and migrating databases declaratively."
+source_url: "https://atlasgo.io/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/atlasgo.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://atlasgo.io/>\n- Repository: <https://github.com/ariga/atlas>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

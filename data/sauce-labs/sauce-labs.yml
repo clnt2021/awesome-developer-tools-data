@@ -1,0 +1,9 @@
+name: "Sauce Labs"
+description: "Cloud testing platform for web and mobile apps on real devices and browsers."
+source_url: "https://saucelabs.com/"
+category: "Testing & QA"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/saucelabs.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://saucelabs.com/>\n"
+updated_at: "2026-12-07 17:27"

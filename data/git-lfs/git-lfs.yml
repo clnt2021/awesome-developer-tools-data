@@ -1,0 +1,9 @@
+name: "Git LFS"
+description: "Git extension for versioning large files outside the main repository."
+source_url: "https://git-lfs.com/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/git-lfs.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://git-lfs.com/>\n- Repository: <https://github.com/git-lfs/git-lfs>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Percy"
+description: "Visual regression testing service from BrowserStack."
+source_url: "https://percy.io/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/percy.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://percy.io/>\n"
+updated_at: "2026-12-07 17:27"

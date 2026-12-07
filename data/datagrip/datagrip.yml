@@ -1,0 +1,10 @@
+name: "DataGrip"
+description: "JetBrains IDE for databases with smart SQL completion and schema tools."
+source_url: "https://www.jetbrains.com/datagrip/"
+category: "Database Tools"
+tags:
+  - "paid"
+  - "jetbrains"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.jetbrains.com/datagrip/>\n"
+updated_at: "2026-12-07 17:27"

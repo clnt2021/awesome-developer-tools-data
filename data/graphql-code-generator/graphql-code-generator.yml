@@ -1,0 +1,10 @@
+name: "GraphQL Code Generator"
+description: "Generates typed code from GraphQL schemas and operations."
+source_url: "https://the-guild.dev/graphql/codegen"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/the-guild.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://the-guild.dev/graphql/codegen>\n- Repository: <https://github.com/dotansimha/graphql-code-generator>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

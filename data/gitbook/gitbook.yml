@@ -1,0 +1,10 @@
+name: "GitBook"
+description: "Documentation platform with Git sync and a web editor."
+source_url: "https://www.gitbook.com/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gitbook.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.gitbook.com/>\n"
+updated_at: "2026-12-07 17:27"

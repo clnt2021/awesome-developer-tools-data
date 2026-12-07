@@ -1,0 +1,9 @@
+name: "Sigstore"
+description: "Open-source project for signing, verifying and protecting software."
+source_url: "https://www.sigstore.dev/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sigstore.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.sigstore.dev/>\n- Repository: <https://github.com/sigstore/sigstore>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

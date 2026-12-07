@@ -1,0 +1,10 @@
+name: "Playwright"
+description: "Microsoft's end-to-end testing framework driving Chromium, Firefox and WebKit."
+source_url: "https://playwright.dev/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "browser"
+icon_url: "https://icons.duckduckgo.com/ip3/playwright.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://playwright.dev/>\n- Repository: <https://github.com/microsoft/playwright>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

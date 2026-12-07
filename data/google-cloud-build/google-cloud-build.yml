@@ -1,0 +1,11 @@
+name: "Google Cloud Build"
+description: "Serverless build service on Google Cloud that runs containerized build steps."
+source_url: "https://cloud.google.com/build"
+category: "CI/CD & Build"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ci-cd"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cloud.google.com/build>\n"
+updated_at: "2026-12-07 17:27"

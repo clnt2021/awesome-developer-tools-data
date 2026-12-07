@@ -1,0 +1,9 @@
+name: "Zed"
+description: "High-performance editor written in Rust with built-in collaboration and AI features."
+source_url: "https://zed.dev/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/zed.dev.ico"
+markdown: "## Details\n\n- Platforms: macOS, Linux, Windows\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zed.dev/>\n- Repository: <https://github.com/zed-industries/zed>\n"
+updated_at: "2026-12-07 17:27"

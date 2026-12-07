@@ -1,0 +1,10 @@
+name: "Selenium"
+description: "Browser automation project and WebDriver standard used for cross-browser testing."
+source_url: "https://www.selenium.dev/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "browser"
+icon_url: "https://icons.duckduckgo.com/ip3/www.selenium.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.selenium.dev/>\n- Repository: <https://github.com/SeleniumHQ/selenium>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

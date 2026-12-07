@@ -1,0 +1,11 @@
+name: "Cribl"
+description: "Data pipeline platform for routing and reshaping log and metric streams."
+source_url: "https://cribl.io/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/cribl.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cribl.io/>\n"
+updated_at: "2026-12-07 17:27"

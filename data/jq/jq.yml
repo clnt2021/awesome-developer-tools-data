@@ -1,0 +1,9 @@
+name: "jq"
+description: "Command-line processor for slicing and transforming JSON."
+source_url: "https://jqlang.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jqlang.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jqlang.org/>\n- Repository: <https://github.com/jqlang/jq>\n"
+updated_at: "2026-12-07 17:27"

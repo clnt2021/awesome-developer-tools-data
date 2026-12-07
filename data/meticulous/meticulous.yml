@@ -1,0 +1,9 @@
+name: "Meticulous"
+description: "Tool that records sessions to generate automatic frontend regression tests."
+source_url: "https://www.meticulous.ai/"
+category: "Testing & QA"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.meticulous.ai.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.meticulous.ai/>\n"
+updated_at: "2026-12-07 17:27"

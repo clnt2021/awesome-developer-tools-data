@@ -1,0 +1,9 @@
+name: "Wiki.js"
+description: "Open-source wiki engine built on Node.js."
+source_url: "https://js.wiki/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/js.wiki.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://js.wiki/>\n- Repository: <https://github.com/requarks/wiki>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,12 @@
+name: "Context7"
+description: "Service that provides up-to-date library documentation to AI coding assistants."
+source_url: "https://context7.com/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/context7.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://context7.com/>\n- Repository: <https://github.com/upstash/context7>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

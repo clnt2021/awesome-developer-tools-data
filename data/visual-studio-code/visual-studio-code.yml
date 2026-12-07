@@ -1,0 +1,9 @@
+name: "Visual Studio Code"
+description: "Cross-platform source code editor from Microsoft with built-in Git, debugging and a large extension marketplace."
+source_url: "https://code.visualstudio.com/"
+category: "Code Editors & IDEs"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/code.visualstudio.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux, Web\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://code.visualstudio.com/>\n- Repository: <https://github.com/microsoft/vscode>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

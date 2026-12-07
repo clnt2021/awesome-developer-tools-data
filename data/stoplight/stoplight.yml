@@ -1,0 +1,11 @@
+name: "Stoplight"
+description: "API design and documentation platform with a visual OpenAPI editor."
+source_url: "https://stoplight.io/"
+category: "API Development & Testing"
+tags:
+  - "paid"
+  - "api"
+  - "openapi"
+icon_url: "https://icons.duckduckgo.com/ip3/stoplight.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://stoplight.io/>\n"
+updated_at: "2026-12-07 17:27"

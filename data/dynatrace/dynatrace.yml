@@ -1,0 +1,9 @@
+name: "Dynatrace"
+description: "AI-assisted observability and application security platform."
+source_url: "https://www.dynatrace.com/"
+category: "Observability & Debugging"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dynatrace.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.dynatrace.com/>\n"
+updated_at: "2026-12-07 17:27"

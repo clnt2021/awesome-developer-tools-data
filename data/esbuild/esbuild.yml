@@ -1,0 +1,10 @@
+name: "esbuild"
+description: "Extremely fast JavaScript and TypeScript bundler and minifier written in Go."
+source_url: "https://esbuild.github.io/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+  - "bundler"
+icon_url: "https://icons.duckduckgo.com/ip3/esbuild.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://esbuild.github.io/>\n- Repository: <https://github.com/evanw/esbuild>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

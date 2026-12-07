@@ -1,0 +1,11 @@
+name: "Reviewable"
+description: "Code review tool for GitHub pull requests with per-file discussion tracking."
+source_url: "https://reviewable.io/"
+category: "Version Control & Code Review"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "code-review"
+icon_url: "https://icons.duckduckgo.com/ip3/reviewable.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://reviewable.io/>\n"
+updated_at: "2026-12-07 17:27"

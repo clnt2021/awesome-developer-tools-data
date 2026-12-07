@@ -1,0 +1,11 @@
+name: "WireMock"
+description: "HTTP mocking tool for simulating APIs in tests and development."
+source_url: "https://www.wiremock.io/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "mocking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wiremock.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.wiremock.io/>\n- Repository: <https://github.com/wiremock/wiremock>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

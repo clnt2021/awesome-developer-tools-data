@@ -1,0 +1,9 @@
+name: "Helix"
+description: "Terminal modal editor with multiple selections and language server support out of the box."
+source_url: "https://helix-editor.com/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/helix-editor.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://helix-editor.com/>\n- Repository: <https://github.com/helix-editor/helix>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

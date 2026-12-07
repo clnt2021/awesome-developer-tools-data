@@ -1,0 +1,10 @@
+name: "InfluxDB"
+description: "Time-series database for metrics, events and real-time analytics."
+source_url: "https://www.influxdata.com/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.influxdata.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.influxdata.com/>\n- Repository: <https://github.com/influxdata/influxdb>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

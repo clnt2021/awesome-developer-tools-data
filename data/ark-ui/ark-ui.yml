@@ -1,0 +1,9 @@
+name: "Ark UI"
+description: "Headless component library that supports several frameworks."
+source_url: "https://ark-ui.com/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ark-ui.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ark-ui.com/>\n- Repository: <https://github.com/chakra-ui/ark>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

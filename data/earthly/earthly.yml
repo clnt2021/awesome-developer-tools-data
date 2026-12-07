@@ -1,0 +1,11 @@
+name: "Earthly"
+description: "Company behind the Earthfile build tool; its site now centers on Earthly Lunar, which enforces engineering standards on pull requests and deploy gates across repos."
+source_url: "https://earthly.dev/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "build"
+  - "containers"
+icon_url: "https://icons.duckduckgo.com/ip3/earthly.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://earthly.dev/>\n- Repository: <https://github.com/earthly/earthly>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Seq"
+description: "Self-hosted server for centralizing structured logs, metrics and traces, so data stays inside your own infrastructure."
+source_url: "https://datalust.co/seq"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/datalust.co.ico"
+markdown: "## Details\n\n- Platforms: Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://datalust.co/seq>\n"
+updated_at: "2026-12-07 17:27"

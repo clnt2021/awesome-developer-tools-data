@@ -1,0 +1,11 @@
+name: "Kong Gateway"
+description: "API gateway built on Nginx with a plugin system and an open-source edition."
+source_url: "https://konghq.com/products/kong-gateway"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/konghq.com.ico"
+markdown: "## Details\n\n- Platforms: Linux, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://konghq.com/products/kong-gateway>\n- Repository: <https://github.com/Kong/kong>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

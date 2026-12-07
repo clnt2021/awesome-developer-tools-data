@@ -1,0 +1,10 @@
+name: "AWS CLI"
+description: "Unified command-line tool for managing Amazon Web Services."
+source_url: "https://aws.amazon.com/cli/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://aws.amazon.com/cli/>\n- Repository: <https://github.com/aws/aws-cli>\n"
+updated_at: "2026-12-07 17:27"

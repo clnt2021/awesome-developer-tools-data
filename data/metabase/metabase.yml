@@ -1,0 +1,9 @@
+name: "Metabase"
+description: "Open-source business intelligence tool for asking questions of data without SQL."
+source_url: "https://www.metabase.com/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.metabase.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.metabase.com/>\n- Repository: <https://github.com/metabase/metabase>\n"
+updated_at: "2026-12-07 17:27"

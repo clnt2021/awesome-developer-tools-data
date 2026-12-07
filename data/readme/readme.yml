@@ -1,0 +1,10 @@
+name: "ReadMe"
+description: "Developer hub for API documentation with usage analytics."
+source_url: "https://readme.com/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/readme.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://readme.com/>\n"
+updated_at: "2026-12-07 17:27"

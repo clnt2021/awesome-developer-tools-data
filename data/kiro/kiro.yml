@@ -1,0 +1,11 @@
+name: "Kiro"
+description: "AWS agentic IDE that turns prompts into specs, tasks and code."
+source_url: "https://kiro.dev/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/kiro.dev.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://kiro.dev/>\n"
+updated_at: "2026-12-07 17:27"

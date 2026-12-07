@@ -1,0 +1,10 @@
+name: "Connect RPC"
+description: "Family of libraries for building browser and gRPC-compatible HTTP APIs from Protobuf."
+source_url: "https://connectrpc.com/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/connectrpc.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://connectrpc.com/>\n- Repository: <https://github.com/connectrpc/connect-es>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

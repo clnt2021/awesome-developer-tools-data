@@ -1,0 +1,9 @@
+name: "Vue DevTools"
+description: "Browser and standalone devtools for debugging Vue applications."
+source_url: "https://devtools.vuejs.org/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/devtools.vuejs.org.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://devtools.vuejs.org/>\n- Repository: <https://github.com/vuejs/devtools>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

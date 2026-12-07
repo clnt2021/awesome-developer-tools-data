@@ -1,0 +1,11 @@
+name: "Swagger Editor"
+description: "Browser editor for writing and validating OpenAPI definitions with live preview."
+source_url: "https://swagger.io/tools/swagger-editor/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "openapi"
+icon_url: "https://icons.duckduckgo.com/ip3/swagger.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://swagger.io/tools/swagger-editor/>\n- Repository: <https://github.com/swagger-api/swagger-editor>\n"
+updated_at: "2026-12-07 17:27"

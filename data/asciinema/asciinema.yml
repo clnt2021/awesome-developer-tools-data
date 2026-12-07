@@ -1,0 +1,9 @@
+name: "asciinema"
+description: "Records and shares terminal sessions as lightweight text-based recordings."
+source_url: "https://asciinema.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/asciinema.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://asciinema.org/>\n- Repository: <https://github.com/asciinema/asciinema>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

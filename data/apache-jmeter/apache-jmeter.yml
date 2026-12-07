@@ -1,0 +1,9 @@
+name: "Apache JMeter"
+description: "Java application for load testing and measuring performance of services."
+source_url: "https://jmeter.apache.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jmeter.apache.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jmeter.apache.org/>\n- Repository: <https://github.com/apache/jmeter>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

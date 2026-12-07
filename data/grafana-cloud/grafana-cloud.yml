@@ -1,0 +1,10 @@
+name: "Grafana Cloud"
+description: "Hosted stack of Grafana, Prometheus, Loki and Tempo with a free tier."
+source_url: "https://grafana.com/products/cloud/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://grafana.com/products/cloud/>\n"
+updated_at: "2026-12-07 17:27"

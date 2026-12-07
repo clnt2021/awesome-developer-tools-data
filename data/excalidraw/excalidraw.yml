@@ -1,0 +1,9 @@
+name: "Excalidraw"
+description: "Virtual whiteboard for sketching hand-drawn style diagrams."
+source_url: "https://excalidraw.com/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/excalidraw.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://excalidraw.com/>\n- Repository: <https://github.com/excalidraw/excalidraw>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

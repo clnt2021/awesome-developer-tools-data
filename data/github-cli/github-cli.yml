@@ -1,0 +1,10 @@
+name: "GitHub CLI"
+description: "Official command-line tool for GitHub pull requests, issues and repositories."
+source_url: "https://cli.github.com/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/cli.github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cli.github.com/>\n- Repository: <https://github.com/cli/cli>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

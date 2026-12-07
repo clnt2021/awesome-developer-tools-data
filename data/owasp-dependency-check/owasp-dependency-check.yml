@@ -1,0 +1,9 @@
+name: "OWASP Dependency-Check"
+description: "Software composition analysis tool that identifies known vulnerable dependencies."
+source_url: "https://owasp.org/www-project-dependency-check/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/owasp.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://owasp.org/www-project-dependency-check/>\n- Repository: <https://github.com/dependency-check/DependencyCheck>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

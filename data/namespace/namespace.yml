@@ -1,0 +1,9 @@
+name: "Namespace"
+description: "Compute platform for fast CI runners, Docker builds and dev environments."
+source_url: "https://namespace.so/"
+category: "CI/CD & Build"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/namespace.so.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://namespace.so/>\n"
+updated_at: "2026-12-07 17:27"

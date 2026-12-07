@@ -1,0 +1,10 @@
+name: "Instatus"
+description: "Status page service with a free plan and custom domains."
+source_url: "https://instatus.com/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/instatus.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://instatus.com/>\n"
+updated_at: "2026-12-07 17:27"

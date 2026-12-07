@@ -1,0 +1,10 @@
+name: "Codecov"
+description: "Code coverage reporting service that comments on pull requests."
+source_url: "https://about.codecov.io/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/about.codecov.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://about.codecov.io/>\n"
+updated_at: "2026-12-07 17:27"

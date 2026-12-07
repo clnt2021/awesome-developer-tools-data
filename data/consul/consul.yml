@@ -1,0 +1,10 @@
+name: "Consul"
+description: "Service networking tool for discovery and configuration."
+source_url: "https://developer.hashicorp.com/consul"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.hashicorp.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://developer.hashicorp.com/consul>\n- Repository: <https://github.com/hashicorp/consul>\n"
+updated_at: "2026-12-07 17:27"

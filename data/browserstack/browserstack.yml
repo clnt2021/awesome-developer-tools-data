@@ -1,0 +1,9 @@
+name: "BrowserStack"
+description: "Cloud access to real browsers and devices for manual and automated testing."
+source_url: "https://www.browserstack.com/"
+category: "Testing & QA"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.browserstack.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.browserstack.com/>\n"
+updated_at: "2026-12-07 17:27"

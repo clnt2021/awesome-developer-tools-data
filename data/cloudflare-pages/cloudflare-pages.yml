@@ -1,0 +1,11 @@
+name: "Cloudflare Pages"
+description: "Cloudflare's hosting for frontend sites with Git deployments."
+source_url: "https://www.cloudflare.com/products/pages/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "hosting"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cloudflare.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.cloudflare.com/products/pages/>\n"
+updated_at: "2026-12-07 17:27"

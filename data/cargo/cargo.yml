@@ -1,0 +1,10 @@
+name: "Cargo"
+description: "Rust's build tool and package manager."
+source_url: "https://doc.rust-lang.org/cargo/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+  - "package-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/doc.rust-lang.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://doc.rust-lang.org/cargo/>\n- Repository: <https://github.com/rust-lang/cargo>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

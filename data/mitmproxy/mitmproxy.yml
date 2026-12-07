@@ -1,0 +1,10 @@
+name: "mitmproxy"
+description: "Interactive HTTPS proxy with console, web and scripting interfaces for debugging traffic."
+source_url: "https://mitmproxy.org/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mitmproxy.org.ico"
+markdown: "## Details\n\n- Platforms: CLI, macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mitmproxy.org/>\n- Repository: <https://github.com/mitmproxy/mitmproxy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

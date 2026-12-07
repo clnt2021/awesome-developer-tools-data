@@ -1,0 +1,9 @@
+name: "ChartDB"
+description: "Open-source tool that visualizes a database schema from a single query."
+source_url: "https://chartdb.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/chartdb.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chartdb.io/>\n- Repository: <https://github.com/chartdb/chartdb>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

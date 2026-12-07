@@ -1,0 +1,9 @@
+name: "Nginx Proxy Manager"
+description: "Web UI for managing Nginx proxy hosts and SSL certificates."
+source_url: "https://nginxproxymanager.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nginxproxymanager.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nginxproxymanager.com/>\n- Repository: <https://github.com/NginxProxyManager/nginx-proxy-manager>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

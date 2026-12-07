@@ -1,0 +1,10 @@
+name: "Bandit"
+description: "Finds common security issues in Python code."
+source_url: "https://bandit.readthedocs.io/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/bandit.readthedocs.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bandit.readthedocs.io/>\n- Repository: <https://github.com/PyCQA/bandit>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

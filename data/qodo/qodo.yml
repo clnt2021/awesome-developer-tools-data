@@ -1,0 +1,11 @@
+name: "Qodo"
+description: "AI code integrity platform for test generation and code review, formerly CodiumAI."
+source_url: "https://www.qodo.ai/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qodo.ai.ico"
+markdown: "## Details\n\n- Platforms: Web, macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.qodo.ai/>\n- Repository: <https://github.com/The-PR-Agent/pr-agent>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Nushell"
+description: "Shell that treats command output as structured tables."
+source_url: "https://www.nushell.sh/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nushell.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.nushell.sh/>\n- Repository: <https://github.com/nushell/nushell>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

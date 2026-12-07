@@ -1,0 +1,10 @@
+name: "PostGraphile"
+description: "Builds a GraphQL API automatically from a PostgreSQL schema."
+source_url: "https://postgraphile.org/postgraphile/4/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/postgraphile.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://postgraphile.org/postgraphile/4/>\n- Repository: <https://github.com/graphile/crystal>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

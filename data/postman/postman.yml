@@ -1,0 +1,11 @@
+name: "Postman"
+description: "API platform for designing, testing, documenting and monitoring APIs with team workspaces."
+source_url: "https://www.postman.com/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.postman.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux, Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.postman.com/>\n"
+updated_at: "2026-12-07 17:27"

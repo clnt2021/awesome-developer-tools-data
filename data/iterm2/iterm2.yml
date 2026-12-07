@@ -1,0 +1,9 @@
+name: "iTerm2"
+description: "Feature-rich terminal replacement for macOS."
+source_url: "https://iterm2.com/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/iterm2.com.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://iterm2.com/>\n- Repository: <https://github.com/gnachman/iTerm2>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

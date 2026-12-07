@@ -1,0 +1,10 @@
+name: "Android Studio"
+description: "Google's official IDE for Android app development, built on IntelliJ."
+source_url: "https://developer.android.com/studio"
+category: "Code Editors & IDEs"
+tags:
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.android.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developer.android.com/studio>\n"
+updated_at: "2026-12-07 17:27"

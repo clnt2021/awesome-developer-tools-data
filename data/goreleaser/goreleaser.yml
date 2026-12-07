@@ -1,0 +1,10 @@
+name: "GoReleaser"
+description: "Release automation that builds and publishes Go binaries and packages."
+source_url: "https://goreleaser.com/"
+category: "CI/CD & Build"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/goreleaser.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://goreleaser.com/>\n- Repository: <https://github.com/goreleaser/goreleaser>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

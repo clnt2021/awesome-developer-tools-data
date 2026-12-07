@@ -1,0 +1,9 @@
+name: "Robot Framework"
+description: "Keyword-driven automation framework for acceptance testing and RPA."
+source_url: "https://robotframework.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/robotframework.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://robotframework.org/>\n- Repository: <https://github.com/robotframework/robotframework>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

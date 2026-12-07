@@ -1,0 +1,10 @@
+name: "Ona"
+description: "Cloud platform, formerly Gitpod, for running AI software engineering agents in managed environments with orchestration, governance and security controls."
+source_url: "https://ona.com/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ona.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ona.com/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "DrawSQL"
+description: "Online tool for designing and sharing database schema diagrams."
+source_url: "https://drawsql.app/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/drawsql.app.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://drawsql.app/>\n"
+updated_at: "2026-12-07 17:27"

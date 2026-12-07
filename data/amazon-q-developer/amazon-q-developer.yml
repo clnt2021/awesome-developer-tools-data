@@ -1,0 +1,11 @@
+name: "Amazon Q Developer"
+description: "AWS assistant for coding, debugging and cloud tasks in IDEs and the command line."
+source_url: "https://aws.amazon.com/q/developer/"
+category: "AI Coding Assistants"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://aws.amazon.com/q/developer/>\n"
+updated_at: "2026-12-07 17:27"

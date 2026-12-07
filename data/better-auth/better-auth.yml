@@ -1,0 +1,10 @@
+name: "Better Auth"
+description: "Framework-agnostic authentication library for TypeScript."
+source_url: "https://www.better-auth.com/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/www.better-auth.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.better-auth.com/>\n- Repository: <https://github.com/better-auth/better-auth>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

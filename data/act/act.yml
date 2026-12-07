@@ -1,0 +1,9 @@
+name: "act"
+description: "Runs GitHub Actions workflows locally in Docker containers."
+source_url: "https://nektosact.com/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nektosact.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nektosact.com/>\n- Repository: <https://github.com/nektos/act>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

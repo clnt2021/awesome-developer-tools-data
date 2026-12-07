@@ -1,0 +1,9 @@
+name: "Veracode"
+description: "Application security testing and software composition analysis platform."
+source_url: "https://www.veracode.com/"
+category: "Security & Secrets"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.veracode.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.veracode.com/>\n"
+updated_at: "2026-12-07 17:27"

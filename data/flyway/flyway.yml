@@ -1,0 +1,10 @@
+name: "Flyway"
+description: "Version-based database migration tool from Redgate."
+source_url: "https://www.red-gate.com/products/flyway/community/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.red-gate.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.red-gate.com/products/flyway/community/>\n- Repository: <https://github.com/flyway/flyway>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

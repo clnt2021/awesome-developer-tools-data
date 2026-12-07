@@ -1,0 +1,11 @@
+name: "Elastic Stack"
+description: "Elasticsearch, Kibana and Beats for log search and analytics."
+source_url: "https://www.elastic.co/elastic-stack"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/www.elastic.co.ico"
+markdown: "## Details\n\n- Platforms: Web, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.elastic.co/elastic-stack>\n- Repository: <https://github.com/elastic/elasticsearch>\n"
+updated_at: "2026-12-07 17:27"

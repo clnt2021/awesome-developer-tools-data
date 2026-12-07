@@ -1,0 +1,10 @@
+name: "Sourcegraph"
+description: "Code search and context platform that gives developers and AI agents a view across large codebases."
+source_url: "https://sourcegraph.com/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/sourcegraph.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sourcegraph.com/>\n"
+updated_at: "2026-12-07 17:27"

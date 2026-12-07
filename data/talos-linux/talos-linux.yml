@@ -1,0 +1,10 @@
+name: "Talos Linux"
+description: "Minimal, immutable operating system for running Kubernetes."
+source_url: "https://www.siderolabs.com/talos-linux"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/www.siderolabs.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.siderolabs.com/talos-linux>\n- Repository: <https://github.com/siderolabs/talos>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

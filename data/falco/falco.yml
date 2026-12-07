@@ -1,0 +1,10 @@
+name: "Falco"
+description: "Cloud native runtime security tool that detects unexpected behavior."
+source_url: "https://falco.org/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/falco.org.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://falco.org/>\n- Repository: <https://github.com/falcosecurity/falco>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Fly.io"
+description: "Platform for running apps close to users on micro VMs."
+source_url: "https://fly.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "hosting"
+icon_url: "https://icons.duckduckgo.com/ip3/fly.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://fly.io/>\n"
+updated_at: "2026-12-07 17:27"

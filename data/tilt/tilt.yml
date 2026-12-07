@@ -1,0 +1,10 @@
+name: "Tilt"
+description: "Local development tool for multi-service Kubernetes apps with live updates."
+source_url: "https://tilt.dev/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/tilt.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tilt.dev/>\n- Repository: <https://github.com/tilt-dev/tilt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

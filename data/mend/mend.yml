@@ -1,0 +1,9 @@
+name: "Mend"
+description: "Application security platform covering dependencies and code."
+source_url: "https://www.mend.io/"
+category: "Security & Secrets"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mend.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.mend.io/>\n"
+updated_at: "2026-12-07 17:27"

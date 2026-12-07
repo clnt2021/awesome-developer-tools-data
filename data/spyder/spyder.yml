@@ -1,0 +1,10 @@
+name: "Spyder"
+description: "Scientific Python IDE with variable explorer, profiler and IPython console."
+source_url: "https://www.spyder-ide.org/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spyder-ide.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.spyder-ide.org/>\n- Repository: <https://github.com/spyder-ide/spyder>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

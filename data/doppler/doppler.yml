@@ -1,0 +1,11 @@
+name: "Doppler"
+description: "Secrets manager that syncs environment variables across environments."
+source_url: "https://www.doppler.com/"
+category: "Security & Secrets"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "secrets"
+icon_url: "https://icons.duckduckgo.com/ip3/www.doppler.com.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.doppler.com/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Ionic"
+description: "Toolkit for building cross-platform mobile and web apps."
+source_url: "https://ionicframework.com/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/ionicframework.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ionicframework.com/>\n- Repository: <https://github.com/ionic-team/ionic-framework>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

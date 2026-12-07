@@ -1,0 +1,11 @@
+name: "Checkly"
+description: "Monitoring as code that runs Playwright checks against production."
+source_url: "https://www.checklyhq.com/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.checklyhq.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.checklyhq.com/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Storybook"
+description: "Workshop for building and testing UI components in isolation."
+source_url: "https://storybook.js.org/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/storybook.js.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://storybook.js.org/>\n- Repository: <https://github.com/storybookjs/storybook>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

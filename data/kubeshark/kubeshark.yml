@@ -1,0 +1,10 @@
+name: "Kubeshark"
+description: "Traffic viewer for Kubernetes clusters, like Wireshark for the cluster."
+source_url: "https://kubeshark.com/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/kubeshark.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kubeshark.com/>\n- Repository: <https://github.com/kubeshark/kubeshark>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

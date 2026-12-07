@@ -1,0 +1,10 @@
+name: "BBEdit"
+description: "Long-standing macOS text, HTML and code editor with strong search and replace tools and a free mode."
+source_url: "https://www.barebones.com/products/bbedit/"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.barebones.com.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.barebones.com/products/bbedit/>\n"
+updated_at: "2026-12-07 17:27"

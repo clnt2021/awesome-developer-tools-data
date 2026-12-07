@@ -1,0 +1,11 @@
+name: "Rider"
+description: "JetBrains IDE for building .NET applications and games on Windows, macOS and Linux, with support for ASP.NET, MAUI, Blazor, Unity, Unreal Engine and Godot."
+source_url: "https://www.jetbrains.com/rider/"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "jetbrains"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jetbrains.com/rider/>\n"
+updated_at: "2026-12-07 17:27"

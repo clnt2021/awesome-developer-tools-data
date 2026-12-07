@@ -1,0 +1,11 @@
+name: "Claude Code"
+description: "Anthropic's agentic coding tool that works in the terminal and IDEs on a local codebase."
+source_url: "https://claude.com/product/claude-code"
+category: "AI Coding Assistants"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://claude.com/product/claude-code>\n"
+updated_at: "2026-12-07 17:27"

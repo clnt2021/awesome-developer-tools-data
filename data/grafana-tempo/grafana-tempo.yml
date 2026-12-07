@@ -1,0 +1,9 @@
+name: "Grafana Tempo"
+description: "Distributed tracing backend that stores traces in object storage."
+source_url: "https://grafana.com/oss/tempo/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://grafana.com/oss/tempo/>\n- Repository: <https://github.com/grafana/tempo>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:27"

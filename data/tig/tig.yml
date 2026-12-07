@@ -1,0 +1,9 @@
+name: "tig"
+description: "Text-mode interface for browsing Git repositories."
+source_url: "https://jonas.github.io/tig/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jonas.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jonas.github.io/tig/>\n- Repository: <https://github.com/jonas/tig>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

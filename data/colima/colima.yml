@@ -1,0 +1,10 @@
+name: "Colima"
+description: "Command-line tool that starts Docker, containerd or Kubernetes runtimes inside a lightweight Linux VM on macOS and Linux, with little configuration."
+source_url: "https://github.com/abiosoft/colima"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+  - "containers"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/abiosoft/colima>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

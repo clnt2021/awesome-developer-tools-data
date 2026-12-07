@@ -1,0 +1,9 @@
+name: "MinIO"
+description: "S3-compatible object storage you can run locally or in production."
+source_url: "https://min.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/min.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://min.io/>\n"
+updated_at: "2026-12-07 17:27"

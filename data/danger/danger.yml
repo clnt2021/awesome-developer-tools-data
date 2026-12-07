@@ -1,0 +1,11 @@
+name: "Danger"
+description: "Automates common code review chores in CI."
+source_url: "https://danger.systems/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+  - "code-review"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/danger.systems.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://danger.systems/>\n- Repository: <https://github.com/danger/danger>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

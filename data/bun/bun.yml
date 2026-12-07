@@ -1,0 +1,10 @@
+name: "Bun"
+description: "JavaScript runtime, bundler, test runner and package manager in one binary."
+source_url: "https://bun.sh/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+  - "package-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/bun.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://bun.sh/>\n- Repository: <https://github.com/oven-sh/bun>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "SQLAlchemy"
+description: "Python SQL toolkit and ORM."
+source_url: "https://www.sqlalchemy.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sqlalchemy.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.sqlalchemy.org/>\n- Repository: <https://github.com/sqlalchemy/sqlalchemy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

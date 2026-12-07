@@ -1,0 +1,10 @@
+name: "Liquibase"
+description: "Database change governance platform for automated, auditable schema changes across many databases and CI/CD pipelines, with an open-source core."
+source_url: "https://www.liquibase.com/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.liquibase.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.liquibase.com/>\n- Repository: <https://github.com/liquibase/liquibase>\n"
+updated_at: "2026-12-07 17:27"

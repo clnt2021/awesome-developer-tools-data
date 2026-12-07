@@ -1,0 +1,9 @@
+name: "Telegraf"
+description: "Plugin-driven agent for collecting and sending metrics and events."
+source_url: "https://www.influxdata.com/time-series-platform/telegraf/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.influxdata.com.ico"
+markdown: "## Details\n\n- Platforms: Linux, macOS, Windows\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.influxdata.com/time-series-platform/telegraf/>\n- Repository: <https://github.com/influxdata/telegraf>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

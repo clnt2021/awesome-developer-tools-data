@@ -1,0 +1,9 @@
+name: "Material for MkDocs"
+description: "Theme and toolkit for MkDocs documentation sites. The project site says it reaches end of life in May 2027."
+source_url: "https://squidfunk.github.io/mkdocs-material/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/squidfunk.github.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://squidfunk.github.io/mkdocs-material/>\n- Repository: <https://github.com/squidfunk/mkdocs-material>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

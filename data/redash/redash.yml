@@ -1,0 +1,9 @@
+name: "Redash"
+description: "Open-source tool to query data sources and share dashboards."
+source_url: "https://redash.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/redash.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://redash.io/>\n- Repository: <https://github.com/getredash/redash>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 17:27"

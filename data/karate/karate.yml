@@ -1,0 +1,9 @@
+name: "Karate"
+description: "Test framework that combines API testing, mocks and performance checks in a readable DSL."
+source_url: "https://www.karatelabs.io/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.karatelabs.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.karatelabs.io/>\n- Repository: <https://github.com/karatelabs/karate>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

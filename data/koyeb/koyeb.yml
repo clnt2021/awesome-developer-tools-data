@@ -1,0 +1,10 @@
+name: "Koyeb"
+description: "Cloud platform for deploying APIs, inference workloads and databases on GPUs and CPUs, with deployment across many regions."
+source_url: "https://www.koyeb.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.koyeb.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.koyeb.com/>\n"
+updated_at: "2026-12-07 17:27"

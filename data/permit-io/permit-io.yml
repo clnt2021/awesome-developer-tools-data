@@ -1,0 +1,10 @@
+name: "Permit.io"
+description: "Authorization as a service with a policy editor."
+source_url: "https://www.permit.io/"
+category: "Security & Secrets"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.permit.io.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.permit.io/>\n"
+updated_at: "2026-12-07 17:27"

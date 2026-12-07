@@ -1,0 +1,10 @@
+name: "Terragrunt"
+description: "Thin wrapper for Terraform and OpenTofu that keeps configs DRY."
+source_url: "https://terragrunt.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "iac"
+icon_url: "https://icons.duckduckgo.com/ip3/terragrunt.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://terragrunt.com/>\n- Repository: <https://github.com/gruntwork-io/terragrunt>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

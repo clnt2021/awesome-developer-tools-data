@@ -1,0 +1,10 @@
+name: "Wrangler"
+description: "Command-line tool for building and deploying Cloudflare Workers."
+source_url: "https://developers.cloudflare.com/workers/wrangler/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.cloudflare.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://developers.cloudflare.com/workers/wrangler/>\n- Repository: <https://github.com/cloudflare/workers-sdk>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

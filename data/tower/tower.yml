@@ -1,0 +1,9 @@
+name: "Tower"
+description: "Git client for Mac and Windows with visual history and undo."
+source_url: "https://www.git-tower.com/"
+category: "Version Control & Code Review"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.git-tower.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.git-tower.com/>\n"
+updated_at: "2026-12-07 17:27"

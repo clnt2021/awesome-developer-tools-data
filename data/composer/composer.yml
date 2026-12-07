@@ -1,0 +1,10 @@
+name: "Composer"
+description: "Dependency manager for PHP."
+source_url: "https://getcomposer.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+  - "package-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/getcomposer.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getcomposer.org/>\n- Repository: <https://github.com/composer/composer>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

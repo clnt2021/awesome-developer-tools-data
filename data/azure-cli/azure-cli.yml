@@ -1,0 +1,10 @@
+name: "Azure CLI"
+description: "Microsoft's cross-platform CLI for creating and administering Azure resources, usable interactively or from automation scripts."
+source_url: "https://learn.microsoft.com/cli/azure/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://learn.microsoft.com/cli/azure/>\n- Repository: <https://github.com/Azure/azure-cli>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,9 @@
+name: "Just"
+description: "Command runner that saves project recipes in a justfile."
+source_url: "https://just.systems/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/just.systems.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://just.systems/>\n- Repository: <https://github.com/casey/just>\n\nLicense: CC0-1.0.\n"
+updated_at: "2026-12-07 17:27"

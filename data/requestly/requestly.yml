@@ -1,0 +1,11 @@
+name: "Requestly"
+description: "API client for designing, building and testing APIs, with Git-based collaboration; also known for intercepting and mocking HTTP requests."
+source_url: "https://requestly.com/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/requestly.com.ico"
+markdown: "## Details\n\n- Platforms: Web, macOS, Windows\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://requestly.com/>\n- Repository: <https://github.com/requestly/requestly>\n"
+updated_at: "2026-12-07 17:27"

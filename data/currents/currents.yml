@@ -1,0 +1,10 @@
+name: "Currents"
+description: "Cloud dashboard for Cypress and Playwright runs with parallel execution."
+source_url: "https://currents.dev/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/currents.dev.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://currents.dev/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "DeepWiki"
+description: "AI-generated documentation and chat for public GitHub repositories."
+source_url: "https://deepwiki.com/"
+category: "Documentation"
+tags:
+  - "free-plan"
+  - "ai-powered"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/deepwiki.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://deepwiki.com/>\n"
+updated_at: "2026-12-07 17:27"

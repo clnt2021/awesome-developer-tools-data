@@ -1,0 +1,9 @@
+name: "Notepad++"
+description: "Free source code editor for Windows with syntax highlighting and plugin support."
+source_url: "https://notepad-plus-plus.org/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/notepad-plus-plus.org.ico"
+markdown: "## Details\n\n- Platforms: Windows\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://notepad-plus-plus.org/>\n- Repository: <https://github.com/notepad-plus-plus/notepad-plus-plus>\n"
+updated_at: "2026-12-07 17:27"

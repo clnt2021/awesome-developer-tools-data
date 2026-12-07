@@ -1,0 +1,9 @@
+name: "Local"
+description: "Local by Flywheel app for running WordPress sites on a local machine."
+source_url: "https://www.localwp.com/"
+category: "Local Development & Environments"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.localwp.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.localwp.com/>\n"
+updated_at: "2026-12-07 17:27"

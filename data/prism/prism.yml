@@ -1,0 +1,12 @@
+name: "Prism"
+description: "HTTP mock server that serves responses from an OpenAPI description."
+source_url: "https://stoplight.io/open-source/prism"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "mocking"
+  - "openapi"
+icon_url: "https://icons.duckduckgo.com/ip3/stoplight.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://stoplight.io/open-source/prism>\n- Repository: <https://github.com/stoplightio/prism>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

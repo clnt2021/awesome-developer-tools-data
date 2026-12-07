@@ -1,0 +1,12 @@
+name: "Fern"
+description: "Generates SDKs and API reference docs from API definitions."
+source_url: "https://buildwithfern.com/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "docs"
+icon_url: "https://icons.duckduckgo.com/ip3/buildwithfern.com.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://buildwithfern.com/>\n- Repository: <https://github.com/fern-api/fern>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

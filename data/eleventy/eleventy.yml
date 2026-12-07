@@ -1,0 +1,9 @@
+name: "Eleventy"
+description: "Simple static site generator written in JavaScript."
+source_url: "https://www.11ty.dev/"
+category: "Documentation"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.11ty.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.11ty.dev/>\n- Repository: <https://github.com/11ty/buildawesome>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Charles Proxy"
+description: "Debugging proxy for viewing HTTP and HTTPS traffic between apps and the internet."
+source_url: "https://www.charlesproxy.com/"
+category: "API Development & Testing"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.charlesproxy.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.charlesproxy.com/>\n"
+updated_at: "2026-12-07 17:27"

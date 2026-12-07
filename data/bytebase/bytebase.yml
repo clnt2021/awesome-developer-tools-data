@@ -1,0 +1,10 @@
+name: "Bytebase"
+description: "Database governance platform covering schema migration, change review, data fixes and controlled query access on Postgres, MySQL, SQL Server, Oracle and other engines."
+source_url: "https://www.bytebase.com/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bytebase.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bytebase.com/>\n- Repository: <https://github.com/bytebase/bytebase>\n"
+updated_at: "2026-12-07 17:27"

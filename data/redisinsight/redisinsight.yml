@@ -1,0 +1,9 @@
+name: "RedisInsight"
+description: "Official GUI for visualizing and debugging Redis data."
+source_url: "https://redis.io/insight/"
+category: "Database Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/redis.io.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://redis.io/insight/>\n- Repository: <https://github.com/redis/RedisInsight>\n"
+updated_at: "2026-12-07 17:27"

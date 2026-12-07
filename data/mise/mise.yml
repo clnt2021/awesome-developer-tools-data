@@ -1,0 +1,9 @@
+name: "Mise"
+description: "Polyglot tool version manager, env var and task runner."
+source_url: "https://mise.jdx.dev/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/mise.jdx.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mise.jdx.dev/>\n- Repository: <https://github.com/jdx/mise>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

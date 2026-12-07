@@ -1,0 +1,10 @@
+name: "SWE-agent"
+description: "Princeton project that lets a language model fix GitHub issues autonomously."
+source_url: "https://swe-agent.com/"
+category: "AI Coding Assistants"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/swe-agent.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://swe-agent.com/>\n- Repository: <https://github.com/SWE-agent/SWE-agent>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

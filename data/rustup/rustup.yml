@@ -1,0 +1,9 @@
+name: "rustup"
+description: "Installer and toolchain manager for Rust."
+source_url: "https://rustup.rs/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/rustup.rs.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rustup.rs/>\n- Repository: <https://github.com/rust-lang/rustup>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

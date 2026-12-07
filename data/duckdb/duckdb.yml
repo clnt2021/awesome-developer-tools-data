@@ -1,0 +1,9 @@
+name: "DuckDB"
+description: "In-process analytical SQL database that reads files such as Parquet and CSV."
+source_url: "https://duckdb.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/duckdb.org.ico"
+markdown: "## Details\n\n- Platforms: CLI, macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://duckdb.org/>\n- Repository: <https://github.com/duckdb/duckdb>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

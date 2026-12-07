@@ -1,0 +1,9 @@
+name: "LaunchDarkly"
+description: "Feature management platform for controlled rollouts."
+source_url: "https://launchdarkly.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/launchdarkly.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://launchdarkly.com/>\n"
+updated_at: "2026-12-07 17:27"

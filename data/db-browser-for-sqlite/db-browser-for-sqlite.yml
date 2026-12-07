@@ -1,0 +1,9 @@
+name: "DB Browser for SQLite"
+description: "Visual tool for creating and editing SQLite databases."
+source_url: "https://sqlitebrowser.org/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sqlitebrowser.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sqlitebrowser.org/>\n- Repository: <https://github.com/sqlitebrowser/sqlitebrowser>\n"
+updated_at: "2026-12-07 17:27"

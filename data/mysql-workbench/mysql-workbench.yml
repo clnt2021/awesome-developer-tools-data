@@ -1,0 +1,9 @@
+name: "MySQL Workbench"
+description: "Visual design and administration tool for MySQL."
+source_url: "https://www.mysql.com/products/workbench/"
+category: "Database Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mysql.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.mysql.com/products/workbench/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "Mintlify"
+description: "Documentation platform for developer docs with MDX and API playgrounds."
+source_url: "https://mintlify.com/docs"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mintlify.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mintlify.com/docs>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,12 @@
+name: "Speakeasy"
+description: "Platform that helps organizations find, protect and govern their AI agents, MCP servers and other AI-powered applications."
+source_url: "https://www.speakeasy.com/"
+category: "Security & Secrets"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "openapi"
+icon_url: "https://icons.duckduckgo.com/ip3/www.speakeasy.com.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.speakeasy.com/>\n"
+updated_at: "2026-12-07 17:27"

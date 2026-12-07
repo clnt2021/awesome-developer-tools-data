@@ -1,0 +1,10 @@
+name: "JUnit"
+description: "Unit testing framework for Java and other languages on the JVM, with annotations and assertions for writing automated tests."
+source_url: "https://junit.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "java"
+icon_url: "https://icons.duckduckgo.com/ip3/junit.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://junit.org/>\n- Repository: <https://github.com/junit-team/junit-framework>\n\nLicense: EPL-2.0.\n"
+updated_at: "2026-12-07 17:27"

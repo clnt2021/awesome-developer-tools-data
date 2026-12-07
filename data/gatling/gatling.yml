@@ -1,0 +1,10 @@
+name: "Gatling"
+description: "Load testing tool with scenarios written as code and an enterprise cloud edition."
+source_url: "https://gatling.io/"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/gatling.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://gatling.io/>\n- Repository: <https://github.com/gatling/gatling>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,11 @@
+name: "Greptile"
+description: "AI code review bot that uses a full-repo index to review pull requests."
+source_url: "https://www.greptile.com/"
+category: "Version Control & Code Review"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "code-review"
+icon_url: "https://icons.duckduckgo.com/ip3/www.greptile.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.greptile.com/>\n"
+updated_at: "2026-12-07 17:27"

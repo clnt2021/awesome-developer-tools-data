@@ -1,0 +1,10 @@
+name: "Gradle"
+description: "Build automation tool for JVM, Android and native projects with incremental builds."
+source_url: "https://gradle.org/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "build"
+icon_url: "https://icons.duckduckgo.com/ip3/gradle.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gradle.org/>\n- Repository: <https://github.com/gradle/gradle>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

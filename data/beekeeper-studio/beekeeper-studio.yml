@@ -1,0 +1,9 @@
+name: "Beekeeper Studio"
+description: "Cross-platform SQL editor and database manager with a clean interface."
+source_url: "https://www.beekeeperstudio.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.beekeeperstudio.io.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.beekeeperstudio.io/>\n- Repository: <https://github.com/beekeeper-studio/beekeeper-studio>\n"
+updated_at: "2026-12-07 17:27"

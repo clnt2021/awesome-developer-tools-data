@@ -1,0 +1,9 @@
+name: "Alacritty"
+description: "GPU-accelerated terminal emulator focused on simplicity and speed."
+source_url: "https://alacritty.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/alacritty.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://alacritty.org/>\n- Repository: <https://github.com/alacritty/alacritty>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

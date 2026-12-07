@@ -1,0 +1,9 @@
+name: "scc"
+description: "Fast code counter that also estimates complexity."
+source_url: "https://github.com/boyter/scc"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/boyter/scc>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

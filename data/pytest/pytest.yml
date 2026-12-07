@@ -1,0 +1,10 @@
+name: "Pytest"
+description: "Python testing framework with fixtures, plugins and simple assert syntax."
+source_url: "https://docs.pytest.org/en/stable/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.pytest.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docs.pytest.org/en/stable/>\n- Repository: <https://github.com/pytest-dev/pytest>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

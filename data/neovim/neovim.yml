@@ -1,0 +1,9 @@
+name: "Neovim"
+description: "Modernized fork of Vim with Lua scripting and an embedded terminal and LSP client."
+source_url: "https://neovim.io/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/neovim.io.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://neovim.io/>\n- Repository: <https://github.com/neovim/neovim>\n"
+updated_at: "2026-12-07 17:27"

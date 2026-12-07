@@ -1,0 +1,9 @@
+name: "Xcode"
+description: "Apple's IDE for building apps for iOS, macOS, watchOS and visionOS."
+source_url: "https://developer.apple.com/xcode/"
+category: "Code Editors & IDEs"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.apple.com.ico"
+markdown: "## Details\n\n- Platforms: macOS\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developer.apple.com/xcode/>\n"
+updated_at: "2026-12-07 17:27"

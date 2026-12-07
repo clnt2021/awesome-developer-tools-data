@@ -1,0 +1,11 @@
+name: "Webhook.site"
+description: "Gives each visitor a personal URL for inspecting incoming webhooks and HTTP requests."
+source_url: "https://webhook.site/"
+category: "API Development & Testing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/webhook.site.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://webhook.site/>\n"
+updated_at: "2026-12-07 17:27"

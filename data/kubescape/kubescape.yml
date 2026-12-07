@@ -1,0 +1,10 @@
+name: "Kubescape"
+description: "Kubernetes security platform scanning clusters and manifests."
+source_url: "https://kubescape.io/"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/kubescape.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://kubescape.io/>\n- Repository: <https://github.com/kubescape/kubescape>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

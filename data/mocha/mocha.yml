@@ -1,0 +1,10 @@
+name: "Mocha"
+description: "Flexible JavaScript test framework running on Node.js and in browsers."
+source_url: "https://mochajs.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/mochajs.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mochajs.org/>\n- Repository: <https://github.com/mochajs/mocha>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "litecli"
+description: "SQLite command-line client with auto-completion."
+source_url: "https://litecli.com/"
+category: "Database Tools"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/litecli.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://litecli.com/>\n- Repository: <https://github.com/dbcli/litecli>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

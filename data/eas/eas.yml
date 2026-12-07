@@ -1,0 +1,11 @@
+name: "EAS"
+description: "Expo Application Services for building, submitting and updating mobile apps."
+source_url: "https://expo.dev/eas"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/expo.dev.ico"
+markdown: "## Details\n\n- Platforms: Web, CLI\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://expo.dev/eas>\n"
+updated_at: "2026-12-07 17:27"

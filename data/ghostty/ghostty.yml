@@ -1,0 +1,9 @@
+name: "Ghostty"
+description: "Fast, native terminal emulator written in Zig."
+source_url: "https://ghostty.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ghostty.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ghostty.org/>\n- Repository: <https://github.com/ghostty-org/ghostty>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

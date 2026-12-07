@@ -1,0 +1,9 @@
+name: "Zellij"
+description: "Terminal workspace and multiplexer with layouts and plugins written in Rust."
+source_url: "https://zellij.dev/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/zellij.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://zellij.dev/>\n- Repository: <https://github.com/zellij-org/zellij>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

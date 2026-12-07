@@ -1,0 +1,10 @@
+name: "Posting"
+description: "Terminal-based API client with a keyboard-driven interface."
+source_url: "https://posting.sh/"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/posting.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://posting.sh/>\n- Repository: <https://github.com/darrenburns/posting>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

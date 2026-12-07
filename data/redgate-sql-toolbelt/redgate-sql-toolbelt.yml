@@ -1,0 +1,9 @@
+name: "Redgate SQL Toolbelt"
+description: "Bundle of SQL Server tools for database design, coding with AI help, source control, testing and deployment."
+source_url: "https://www.red-gate.com/products/sql-toolbelt-essentials/"
+category: "Database Tools"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.red-gate.com.ico"
+markdown: "## Details\n\n- Platforms: Windows\n\n## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.red-gate.com/products/sql-toolbelt-essentials/>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,28 @@
+- id: code-editors-and-ides
+  name: "Code Editors & IDEs"
+- id: ai-coding-assistants
+  name: "AI Coding Assistants"
+- id: api-development-and-testing
+  name: "API Development & Testing"
+- id: ci-cd-and-build
+  name: "CI/CD & Build"
+- id: testing-and-qa
+  name: "Testing & QA"
+- id: observability-and-debugging
+  name: "Observability & Debugging"
+- id: database-tools
+  name: "Database Tools"
+- id: terminal-and-cli-tools
+  name: "Terminal & CLI Tools"
+- id: version-control-and-code-review
+  name: "Version Control & Code Review"
+- id: documentation
+  name: "Documentation"
+- id: security-and-secrets
+  name: "Security & Secrets"
+- id: infrastructure-and-devops
+  name: "Infrastructure & DevOps"
+- id: local-development-and-environments
+  name: "Local Development & Environments"
+- id: design-to-code-and-frontend-tools
+  name: "Design-to-Code & Frontend Tools"

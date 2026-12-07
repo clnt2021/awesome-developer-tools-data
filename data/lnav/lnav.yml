@@ -1,0 +1,10 @@
+name: "Lnav"
+description: "Terminal log file viewer that detects formats and supports SQL queries."
+source_url: "https://lnav.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+  - "logs"
+icon_url: "https://icons.duckduckgo.com/ip3/lnav.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lnav.org/>\n- Repository: <https://github.com/tstack/lnav>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 17:27"

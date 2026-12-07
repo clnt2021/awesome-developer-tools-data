@@ -1,0 +1,9 @@
+name: "Harlequin"
+description: "Terminal-based SQL IDE for working with several databases."
+source_url: "https://harlequin.sh/"
+category: "Database Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/harlequin.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://harlequin.sh/>\n- Repository: <https://github.com/tconbeer/harlequin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

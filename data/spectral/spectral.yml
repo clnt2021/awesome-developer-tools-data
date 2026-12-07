@@ -1,0 +1,11 @@
+name: "Spectral"
+description: "Flexible linter for JSON and YAML documents including OpenAPI descriptions."
+source_url: "https://stoplight.io/open-source/spectral"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "api"
+  - "openapi"
+icon_url: "https://icons.duckduckgo.com/ip3/stoplight.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://stoplight.io/open-source/spectral>\n- Repository: <https://github.com/stoplightio/spectral>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

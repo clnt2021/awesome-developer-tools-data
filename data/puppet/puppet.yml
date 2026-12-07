@@ -1,0 +1,10 @@
+name: "Puppet"
+description: "Configuration management tool with declarative manifests."
+source_url: "https://www.puppet.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.puppet.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.puppet.com/>\n"
+updated_at: "2026-12-07 17:27"

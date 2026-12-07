@@ -1,0 +1,9 @@
+name: "Starship"
+description: "Cross-shell prompt that shows context such as Git branch and language versions."
+source_url: "https://starship.rs/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/starship.rs.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://starship.rs/>\n- Repository: <https://github.com/starship/starship>\n\nLicense: ISC.\n"
+updated_at: "2026-12-07 17:27"

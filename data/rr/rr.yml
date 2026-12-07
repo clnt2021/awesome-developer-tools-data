@@ -1,0 +1,9 @@
+name: "rr"
+description: "Records and replays program executions for deterministic debugging on Linux."
+source_url: "https://rr-project.org/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/rr-project.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rr-project.org/>\n- Repository: <https://github.com/rr-debugger/rr>\n"
+updated_at: "2026-12-07 17:27"

@@ -1,0 +1,10 @@
+name: "TablePlus"
+description: "Native database management GUI for relational and some NoSQL databases."
+source_url: "https://tableplus.com/"
+category: "Database Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tableplus.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://tableplus.com/>\n"
+updated_at: "2026-12-07 17:27"

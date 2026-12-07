@@ -1,0 +1,10 @@
+name: "TypeORM"
+description: "ORM for TypeScript and JavaScript supporting many SQL databases."
+source_url: "https://typeorm.io/"
+category: "Database Tools"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/typeorm.io.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typeorm.io/>\n- Repository: <https://github.com/typeorm/typeorm>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

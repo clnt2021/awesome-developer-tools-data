@@ -1,0 +1,10 @@
+name: "ESLint"
+description: "Pluggable linter for finding and fixing problems in JavaScript and TypeScript."
+source_url: "https://eslint.org/"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/eslint.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://eslint.org/>\n- Repository: <https://github.com/eslint/eslint>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

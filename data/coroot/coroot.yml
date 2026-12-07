@@ -1,0 +1,9 @@
+name: "Coroot"
+description: "Open-source observability with service maps and AI-assisted root cause analysis."
+source_url: "https://coroot.com/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/coroot.com.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://coroot.com/>\n- Repository: <https://github.com/coroot/coroot>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

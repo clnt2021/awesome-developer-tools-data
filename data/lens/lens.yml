@@ -1,0 +1,11 @@
+name: "Lens"
+description: "Desktop IDE for managing Kubernetes clusters."
+source_url: "https://lenshq.io/"
+category: "Infrastructure & DevOps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/lenshq.io.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://lenshq.io/>\n"
+updated_at: "2026-12-07 17:27"

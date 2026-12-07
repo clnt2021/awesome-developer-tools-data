@@ -1,0 +1,9 @@
+name: "CodeQL"
+description: "Semantic code analysis engine for finding vulnerabilities, free for open-source projects."
+source_url: "https://codeql.github.com/"
+category: "Security & Secrets"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/codeql.github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://codeql.github.com/>\n- Repository: <https://github.com/github/codeql>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

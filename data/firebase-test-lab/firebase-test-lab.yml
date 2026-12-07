@@ -1,0 +1,11 @@
+name: "Firebase Test Lab"
+description: "Google cloud service for running app tests on real and virtual devices."
+source_url: "https://firebase.google.com/docs/test-lab"
+category: "Testing & QA"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/firebase.google.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://firebase.google.com/docs/test-lab>\n"
+updated_at: "2026-12-07 17:27"

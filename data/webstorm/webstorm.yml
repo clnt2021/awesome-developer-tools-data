@@ -1,0 +1,12 @@
+name: "WebStorm"
+description: "JetBrains IDE focused on JavaScript, TypeScript and frontend frameworks."
+source_url: "https://www.jetbrains.com/webstorm/"
+category: "Code Editors & IDEs"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "javascript"
+  - "jetbrains"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jetbrains.com/webstorm/>\n"
+updated_at: "2026-12-07 17:27"

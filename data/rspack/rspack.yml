@@ -1,0 +1,10 @@
+name: "Rspack"
+description: "Rust-based bundler with webpack-compatible API and fast builds."
+source_url: "https://rspack.rs/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+  - "bundler"
+icon_url: "https://icons.duckduckgo.com/ip3/rspack.rs.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rspack.rs/>\n- Repository: <https://github.com/web-infra-dev/rspack>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

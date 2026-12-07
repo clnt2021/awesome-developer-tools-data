@@ -1,0 +1,9 @@
+name: "devenv"
+description: "Fast, declarative developer environments built on Nix."
+source_url: "https://devenv.sh/"
+category: "Local Development & Environments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/devenv.sh.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://devenv.sh/>\n- Repository: <https://github.com/cachix/devenv>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

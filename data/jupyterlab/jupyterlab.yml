@@ -1,0 +1,9 @@
+name: "JupyterLab"
+description: "Web-based environment for notebooks, code and data with a modular interface."
+source_url: "https://jupyter.org/"
+category: "Code Editors & IDEs"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jupyter.org.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jupyter.org/>\n- Repository: <https://github.com/jupyterlab/jupyterlab>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

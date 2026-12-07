@@ -1,0 +1,9 @@
+name: "SvelteKit"
+description: "Application framework for Svelte with routing and server rendering."
+source_url: "https://svelte.dev/docs/kit"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/svelte.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://svelte.dev/docs/kit>\n- Repository: <https://github.com/sveltejs/kit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

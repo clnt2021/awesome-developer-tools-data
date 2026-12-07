@@ -1,0 +1,9 @@
+name: "Wireshark"
+description: "Network protocol analyzer for capturing and inspecting packet traffic."
+source_url: "https://www.wireshark.org/"
+category: "Observability & Debugging"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wireshark.org.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.wireshark.org/>\n- Repository: <https://gitlab.com/wireshark/wireshark>\n"
+updated_at: "2026-12-07 17:27"

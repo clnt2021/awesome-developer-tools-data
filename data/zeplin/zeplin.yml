@@ -1,0 +1,10 @@
+name: "Zeplin"
+description: "Handoff tool that connects designers and developers with specs and assets."
+source_url: "https://zeplin.io/"
+category: "Design-to-Code & Frontend Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/zeplin.io.ico"
+markdown: "## Details\n\n- Platforms: Web, macOS\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://zeplin.io/>\n"
+updated_at: "2026-12-07 17:27"

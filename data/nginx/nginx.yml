@@ -1,0 +1,9 @@
+name: "Nginx"
+description: "Web server, reverse proxy and load balancer."
+source_url: "https://nginx.org/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nginx.org.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nginx.org/>\n- Repository: <https://github.com/nginx/nginx>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 17:27"

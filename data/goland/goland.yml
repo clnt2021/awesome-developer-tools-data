@@ -1,0 +1,10 @@
+name: "GoLand"
+description: "JetBrains IDE for Go with refactoring, debugging and database tools built in."
+source_url: "https://www.jetbrains.com/go/"
+category: "Code Editors & IDEs"
+tags:
+  - "paid"
+  - "jetbrains"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Platforms: macOS, Windows, Linux\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.jetbrains.com/go/>\n"
+updated_at: "2026-12-07 17:27"

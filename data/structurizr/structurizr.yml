@@ -1,0 +1,10 @@
+name: "Structurizr"
+description: "Tooling for C4 model software architecture diagrams as code."
+source_url: "https://structurizr.com/"
+category: "Documentation"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/structurizr.com.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://structurizr.com/>\n- Repository: <https://github.com/structurizr/structurizr>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

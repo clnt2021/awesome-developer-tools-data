@@ -1,0 +1,11 @@
+name: "OpenAI Codex"
+description: "OpenAI coding agent available as a CLI, IDE extension and cloud service."
+source_url: "https://openai.com/codex/"
+category: "AI Coding Assistants"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Details\n\n- Platforms: CLI, Web\n\n## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://openai.com/codex/>\n- Repository: <https://github.com/openai/codex>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

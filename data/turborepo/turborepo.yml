@@ -1,0 +1,11 @@
+name: "Turborepo"
+description: "High-performance build system for JavaScript and TypeScript monorepos with caching."
+source_url: "https://turborepo.dev/"
+category: "CI/CD & Build"
+tags:
+  - "open-source"
+  - "monorepo"
+  - "build"
+icon_url: "https://icons.duckduckgo.com/ip3/turborepo.dev.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://turborepo.dev/>\n- Repository: <https://github.com/vercel/turborepo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"

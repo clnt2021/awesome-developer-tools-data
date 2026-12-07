@@ -1,0 +1,10 @@
+name: "Phorge"
+description: "Community fork of Phabricator for code review and project tracking."
+source_url: "https://we.phorge.it/"
+category: "Version Control & Code Review"
+tags:
+  - "open-source"
+  - "code-review"
+icon_url: "https://icons.duckduckgo.com/ip3/we.phorge.it.ico"
+markdown: "## Details\n\n- Platforms: Web\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://we.phorge.it/>\n- Repository: <https://github.com/phorgeit/phorge>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:27"

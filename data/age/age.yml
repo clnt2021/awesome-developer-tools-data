@@ -1,0 +1,9 @@
+name: "age"
+description: "Simple, modern file encryption tool."
+source_url: "https://github.com/FiloSottile/age"
+category: "Security & Secrets"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/FiloSottile/age>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:27"

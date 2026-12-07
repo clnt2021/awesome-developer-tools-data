@@ -1,0 +1,9 @@
+name: "OpenSSH"
+description: "Standard suite of secure remote login and file transfer tools."
+source_url: "https://www.openssh.org/"
+category: "Terminal & CLI Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openssh.org.ico"
+markdown: "## Details\n\n- Platforms: CLI\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.openssh.org/>\n"
+updated_at: "2026-12-07 17:27"

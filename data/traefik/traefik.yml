@@ -1,0 +1,10 @@
+name: "Traefik"
+description: "Cloud-native reverse proxy and load balancer that configures itself from service discovery."
+source_url: "https://traefik.io/traefik/"
+category: "Infrastructure & DevOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/traefik.io.ico"
+markdown: "## Details\n\n- Platforms: Linux\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://traefik.io/traefik/>\n- Repository: <https://github.com/traefik/traefik>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:27"
