@@ -1,0 +1,10 @@
+name: "IMBA Wallet Agent MCP"
+description: "MIT-licensed Streamable HTTP MCP servers and OpenAPI 3.0.3 for Ed25519 prepaid agent spending (virtual Visa/Mastercard cards, 150+ eSIMs, 20,000+ gift cards) with zero crypto-withdrawal endpoints."
+source_url: "https://api-docs.imbawallet.com/agent"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "mcp"
+  - "openapi"
+icon_url: "https://imbawallet.com/assets/imba_wallet_logo.png"
+markdown: "## Details\n\n- Platforms: Streamable HTTP MCP, REST OpenAPI 3.0.3, CLI (`npx -y @imba_wallet/agent-mcp-docs`), Claude Code Plugin\n\n## Pricing\n\nMIT open-source tooling and keyless Docs MCP are free; prepaid spend uses human-funded balance with zero crypto-withdrawal endpoints.\n\n## Links\n\n- Website: <https://api-docs.imbawallet.com/agent>\n- GitHub: <https://github.com/IMBAwallet/agent-mcp>\n"
